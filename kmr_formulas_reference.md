@@ -183,8 +183,8 @@ $$
 | $z(t) = \frac{1}{u + jt} = \frac{u - jt}{u^2 + t^2}$ | Complex KMR flow (imaginary parameter $K=jt$) | 22.1 |
 | $\left( \mathop{\mathrm{Re}} z - \frac{1}{2u} \right)^2 + (\mathop{\mathrm{Im}} z)^2 = \left( \frac{1}{2u} \right)^2$ | Circle invariant in the complex plane | 22.2 |
 | $R = \frac{1}{2\lvert u\rvert}$ | Radius of the complex circle ($u\neq 0$) | 22.2 |
-| $\cos\theta = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin\theta = \frac{t}{\sqrt{u^2 + t^2}}, \quad \theta = \operatorname{atan2}(t,u)$ | Sine and cosine as rational projections of the flow | 22.3 |
-| $\frac{z(t)}{\lvert z(t) \rvert} = e^{-j\theta}, \quad \theta = \operatorname{atan2}(t,u)$ | Euler's formula as polar form of the chain | 22.4 |
+| $\cos\theta = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin\theta = \frac{t}{\sqrt{u^2 + t^2}}$, где $\theta = \mathrm{atan2}(t,u)$ | Sine and cosine as rational projections of the flow | 22.3 |
+| $\frac{z(t)}{\lvert z(t) \rvert} = e^{-j\theta}$, где $\theta = \mathrm{atan2}(t,u)$ | Euler's formula as polar form of the chain | 22.4 |
 
 ### 11b. Algebraic Origin of j and Inverse Multiplicity (S_00022)
 
