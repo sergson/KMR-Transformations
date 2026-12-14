@@ -475,28 +475,30 @@ $$
 \{j,-j,1/j,-1/j\}=\{j,-j\}.
 $$
 
+We label the two branches by sign: $K_+$ is the inverse parameter at target $X=+j$, and $K_-$ is the inverse parameter at target $X=-j$. The signs $+$ and $-$ label the branches; they are not function arguments.
+
 The table therefore collapses pairwise:
 
 $$
 \begin{aligned}
-A\odot K=j=-1/j
+A\odot K_+ = j = -1/j
 &\Longleftrightarrow
-K=-j-\frac{1}{A},\\
-A\odot K=-j=1/j
+K_+ = -j-\frac{1}{A},\\
+A\odot K_- = -j = 1/j
 &\Longleftrightarrow
-K=j-\frac{1}{A}.
+K_- = j-\frac{1}{A}.
 \end{aligned}
 $$
 
-The two remaining parameters are distinct:
+The two parameters are distinct:
 
 $$
-K(-j)-K(j)
+K_- - K_+
 =\left(j-\frac{1}{A}\right)-\left(-j-\frac{1}{A}\right)
 =2j\neq 0.
 $$
 
-Thus four formal target labels produce exactly two distinct values of $K$. This is not a violation of injectivity of the map $K\mapsto X$: for each fixed target $X$, equation (22.8.1) determines a single $K$. The multiplicity comes from the algebraic identification $1/j=-j$, not from two preimages of the same target.
+Thus four formal target labels produce exactly two distinct values of $K$: targets $j$ and $-1/j$ give $K_+$, and targets $-j$ and $1/j$ give $K_-$. This is not a violation of injectivity of the map $K\mapsto X$: for each fixed target $X$, equation (22.8.1) determines a single $K$. The multiplicity comes from the algebraic identification $1/j=-j$, not from two preimages of the same target.
 
 ### 22.8.4. Additional properties
 
@@ -510,23 +512,23 @@ $$
 
 Both inverse parameters therefore correspond to the same positive derivative $X'=1$.
 
-2. **Conjugate symmetry for real $A$.** If $A\in\mathbb{R}$, then conjugation acts as $j\mapsto -j$ and fixes $1/A$, so
+2. **Conjugate symmetry for real $A$.** If $A\in\mathbb{R}$, then conjugation acts as $j\mapsto -j$ and fixes $1/A$. Hence the two inverse parameters form a conjugate pair:
 
 $$
-K(j)^{*} = -(-j) - \frac{1}{A} = j - \frac{1}{A} = K(-j).
+K_+ = -j - \frac{1}{A}, \qquad \overline{K_+} = j - \frac{1}{A} = K_-.
 $$
 
-Thus the two inverse parameters are complex conjugates.
+Thus $K_-=\overline{K_+}$: the two parameters are complex conjugates, not equal. Their difference is $K_- - K_+ = 2j\neq 0$.
 
-3. **Branch selection.** The condition $X'=1$ fixes $X^2=-1$ but not the sign of $X$. The target specification chooses either $X=j$ or $X=-j$. The inverse map then gives two distinct $K$.
+3. **Branch selection.** The condition $X'=1$ fixes $X^2=-1$ but not the sign of $X$. The target specification chooses either $X=+j$ or $X=-j$. The inverse map then gives two distinct $K$: $K_+$ for $X=+j$ and $K_-$ for $X=-j$.
 
 4. **Imaginary shift.** The two parameters differ by
 
 $$
-K(-j)-K(j)=2j.
+K_- - K_+ = 2j.
 $$
 
-Moving from the branch $X=j$ to the branch $X=-j$ is a purely imaginary shift of the chain parameter by $2j$.
+Moving from the branch $X=+j$ to the branch $X=-j$ is a purely imaginary shift of the chain parameter by $2j$.
 
 ## 22.9. Supplement Summary
 
