@@ -182,9 +182,9 @@ $$
 |---------|---------------------|-------------------|
 | $z(t) = \frac{1}{u + jt} = \frac{u - jt}{u^2 + t^2}$ | Complex KMR flow (imaginary parameter $K=jt$) | 22.1 |
 | $\left( \mathop{\mathrm{Re}} z - \frac{1}{2u} \right)^2 + (\mathop{\mathrm{Im}} z)^2 = \left( \frac{1}{2u} \right)^2$ | Circle invariant in the complex plane | 22.2 |
-| $R = \frac{1}{2u}$ | Radius of the complex circle | 22.2 |
-| $\cos\theta = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin\theta = \frac{t}{\sqrt{u^2 + t^2}}, \quad \theta = \arctan(t/u)$ | Sine and cosine as rational projections of the flow | 22.3 |
-| $\frac{z(t)}{\lvert z(t) \rvert} = e^{-j\arctan(t/u)}$ | Euler's formula as polar form of the chain | 22.4 |
+| $R = \frac{1}{2\lvert u\rvert}$ | Radius of the complex circle ($u\neq 0$) | 22.2 |
+| $\cos\theta = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin\theta = \frac{t}{\sqrt{u^2 + t^2}}, \quad \theta = \operatorname{atan2}(t,u)$ | Sine and cosine as rational projections of the flow | 22.3 |
+| $\frac{z(t)}{\lvert z(t) \rvert} = e^{-j\theta}, \quad \theta = \operatorname{atan2}(t,u)$ | Euler's formula as polar form of the chain | 22.4 |
 
 ### 11b. Algebraic Origin of j and Inverse Multiplicity (S_00022)
 
@@ -196,8 +196,8 @@ $$
 | $X^2 = -X',\; X = \pm j\sqrt{X'}$ | Two branches of the square root for $X' > 0$ | 22.0.2 |
 | $X = \pm j,\; X' = 1$ | Two roots of $X^2 = -1$ with unit slope | 22.0.3, 22.0.4 |
 | $1/j = -j,\; -1/j = j$ | Identifications of the two branches | 22.0.4 |
-| $K = \bigl(A \oslash \tfrac{1}{X}\bigr)^{-1} = \dfrac{1}{A} - \dfrac{1}{X}$ | Inverse map via $\oslash$ (corrected) | 22.8.1 |
-| $K = -\bigl(A \odot (-\tfrac{1}{X})\bigr)^{-1} = \dfrac{1}{X} - \dfrac{1}{A}$ | Inverse map via $\odot$ | 22.8.1 |
+| $K = \bigl(A \oslash \tfrac{1}{X}\bigr)^{-1} = \dfrac{1}{A} - \dfrac{1}{X}$ | Inverse map for $A\oslash K=X$, written via $\oslash$ | 22.8.1 |
+| $K = -\bigl(A \odot (-\tfrac{1}{X})\bigr)^{-1} = \dfrac{1}{X} - \dfrac{1}{A}$ | Inverse map for $A\odot K=X$, written via $\odot$ | 22.8.1 |
 | $K = \bigl(A \oslash (-j)\bigr)^{-1} = j + \dfrac{1}{A}$ | Case 1: target $X = j$, via $\oslash$ | 22.8.3 |
 | $K = -\bigl(A \odot j\bigr)^{-1} = -j - \dfrac{1}{A}$ | Case 2: target $X = j$, via $\odot$ | 22.8.3 |
 | $K = \bigl(A \oslash j\bigr)^{-1} = \dfrac{1}{A} - j$ | Case 3: target $X = -j$, via $\oslash$ | 22.8.3 |
