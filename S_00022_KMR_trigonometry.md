@@ -31,8 +31,7 @@ $$
 
 i.e. the trajectory of $X$ as the chain parameter $K$ varies. Trigonometry is not imported from outside: it is born from the division operation of the complex projective Abel basis. The construction is self-contained and requires only the chain algebra of S_00020.
 
-Before the complex continuation, §22.0 establishes the algebraic origin of the imaginary unit $j$. The direct KMR flow satisfies $X'=-X^2$ (S_00009, §9.3). For real $X$, $X'\le 0$; a positive derivative requires $X^2<0$. Extending the value domain by a symbol $j$ with $j^2=-1$ gives $X=\pm j\sqrt{X'}$, i.e. the two branches of the square root of a negative number. §22.8 shows that the four formal targets $j,-j,1/j,-1/j$ collapse to two distinct values, and hence produce exactly two distinct inverse parameters $K$.
-
+Before the complex continuation, §22.0 establishes the algebraic origin of the imaginary unit $j$. The direct KMR flow satisfies $X'=-X^2$ (S_00009, §9.3). For real $X$, $X'\le 0$; a positive derivative requires $X^2<0$. Extending the value domain by a symbol $j$ with $j^2=-1$ gives $X=\pm j\sqrt{X'}$, i.e. the two branches of the square root of a negative number. §22.8 shows that for each fixed equation ($A\odot K=X$ or $A\oslash K=X$) the four formal targets $j,-j,1/j,-1/j$ collapse to two distinct values, and hence produce exactly two distinct inverse parameters $K$.
 ## 22.0. The Flow Equation and the Algebraic Origin of $j$
 
 **Notation.** Throughout this section we write $j$ for the imaginary unit, with $j^2=-1$. This agrees with the convention used in S_00009, S_00020, and S_00021. The symbol $i$ is reserved in the repository for indices (chain step, iteration number), so $j$ is used for the imaginary unit to avoid collision. In the Python reference (§22.7), the built-in `1j` is the same algebraic symbol $j$.
@@ -259,7 +258,7 @@ $$
 \sin\theta(t)=\frac{t}{\sqrt{u^2+t^2}}.
 $$
 
-These expressions are exactly the normalizations of $\mathop{\mathrm{Re}} z$ and $-\mathop{\mathrm{Im}} z$ by the radius $R=1/\sqrt{u^2+t^2}$. In other words, trigonometry is not introduced from outside — circular rotation is born from the division operation of the complex projective Abel basis, i.e. from an **imaginary-parameter chain**.
+These expressions are exactly the normalizations of $\mathop{\mathrm{Re}} z$ and $-\mathop{\mathrm{Im}} z$ by the modulus $|z|=1/\sqrt{u^2+t^2}$ (not by the circle radius $R=1/(2u)$ from §22.2). In other words, trigonometry is not introduced from outside — circular rotation is born from the division operation of the complex projective Abel basis, i.e. from an **imaginary-parameter chain**.
 
 ## 22.4. Relation to Euler's Formula
 
@@ -487,7 +486,7 @@ $$
 | $1/j$ | $\left(A\oslash j\right)^{-1}$ | $\left(A\odot(-j)\right)^{-1}$ | $\dfrac{1}{A}-j$ |
 | $-1/j$ | $\left(A\oslash(-j)\right)^{-1}$ | $\left(A\odot j\right)^{-1}$ | $j+\dfrac{1}{A}$ |
 
-Both expressions in (22.8.2) require $X\neq A$; for $A\in\mathbb{R}$ and $X=\pm j$ this condition holds automatically.
+The expressions with $A\oslash(1/X)$ and $A\odot(-1/X)$ require $X\neq A$; for $A\in\mathbb{R}$ and $X=\pm j$ this condition holds automatically. Throughout, $A\neq 0$ and $X\neq 0$ are also assumed.
 
 ### 22.8.3. Pairwise identification and two distinct parameters
 
@@ -507,7 +506,7 @@ $$
 
 For the direct equation $A\odot K=X$, we label the two branches by sign: $K_+^{\odot}$ is the inverse parameter at target $X=+j$, and $K_-^{\odot}$ is the inverse parameter at target $X=-j$.
 
-The table therefore collapses pairwise:
+Each of the two tables therefore collapses pairwise:
 
 $$
 \begin{aligned}
@@ -549,19 +548,31 @@ K_+^{\oslash} - K_-^{\oslash}
 =2j\neq 0.
 $$
 
-Thus four formal target labels produce exactly two distinct values of $K$: targets $j$ and $-1/j$ give $K_+$, and targets $-j$ and $1/j$ give $K_-$. This is not a violation of injectivity of the map $K\mapsto X$: for each fixed target $X$, equation (22.8.1) determines a single $K$. The multiplicity comes from the algebraic identification $1/j=-j$, not from two preimages of the same target.
+Thus, for each fixed equation, four formal target labels produce exactly two distinct values of $K$. For $A\odot K=X$: targets $j$ and $-1/j$ give $K_+^{\odot}$, and targets $-j$ and $1/j$ give $K_-^{\odot}$. For $A\oslash K=X$: targets $j$ and $-1/j$ give $K_+^{\oslash}$, and targets $-j$ and $1/j$ give $K_-^{\oslash}$. This is not a violation of injectivity of the map $K\mapsto X$: for each fixed target $X$, equation (22.8.1) determines a single $K$. The multiplicity comes from the algebraic identification $1/j=-j$, not from two preimages of the same target.
 
 ### 22.8.4. Additional properties
 
-1. **Same derivative at both targets.** For $X=\pm j$,
+1. **Derivative at both targets.** For $X=\pm j$,
 
 $$
-X^2=-1,
-\qquad
-X'=-X^2=1.
+X^2=-1.
 $$
 
-Both inverse parameters therefore correspond to the same positive derivative $X'=1$.
+For the direct flow $A\odot K=X$,
+
+$$
+X'=-X^2=1,
+$$
+
+so both direct inverse parameters correspond to the same positive derivative $X'=1$.
+
+For the inverse operator $A\oslash K=X$ the flow equation has the opposite sign,
+
+$$
+X'=X^2=-1,
+$$
+
+so both inverse parameters correspond to the same negative derivative $X'=-1$.
 
 2. **Conjugate symmetry for real $A$.** If $A\in\mathbb{R}$, then conjugation acts as $j\mapsto -j$ and fixes $1/A$. Hence for the direct equation $A\odot K=X$:
 
@@ -616,8 +627,15 @@ The algebraic origin of $j$ and the inverse multiplicity can be summarized as fo
 | Four formal targets | $\{j,-j,1/j,-1/j\}=\{j,-j\}$ |
 | Two inverse parameters for $A\odot K=X$ | $K^{\odot}(j)=-j-\dfrac{1}{A},\quad K^{\odot}(-j)=j-\dfrac{1}{A}$ |
 | Two inverse parameters for $A\oslash K=X$ | $K^{\oslash}(j)=j+\dfrac{1}{A},\quad K^{\oslash}(-j)=\dfrac{1}{A}-j$ |
-| Difference | $K^{\odot}(-j)-K^{\odot}(j)=2j,\quad K^{\oslash}(j)-K^{\oslash}(-j)=2j$ |
-| Derivative at both targets | $X'=1$ |
+| Difference for $A\odot K=X$ | $K^{\odot}(-j)-K^{\odot}(j)=2j$ |
+| Difference for $A\oslash K=X$ | $K^{\oslash}(j)-K^{\oslash}(-j)=2j$ |
+| Derivative for $A\odot K=X$ at $X=\pm j$ | $X'=1$ |
+| Derivative for $A\oslash K=X$ at $X=\pm j$ | $X'=-1$ |
 
-The difference $K(-j)-K(j)=2j$ shows that switching between the two branches is a purely imaginary shift of the chain parameter by $2j$.
-Thus the appearance of $j$ is forced by the sign of the right-hand side of the flow equation, and the two branches of $\sqrt{-1}$ produce two distinct inverse parameters, not four.
+The differences
+$$
+K^{\odot}(-j)-K^{\odot}(j)=2j,
+\qquad
+K^{\oslash}(j)-K^{\oslash}(-j)=2j
+$$
+show that switching between the two branches is a purely imaginary shift of the chain parameter by $2j$ (with opposite sign convention for $\odot$ and $\oslash$). Thus the appearance of $j$ is forced by the sign of the right-hand side of the flow equation, and for each fixed equation the two branches of $\sqrt{-1}$ produce two distinct inverse parameters, not four.
