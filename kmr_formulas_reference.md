@@ -18,7 +18,7 @@ This document provides a comprehensive reference of all properties and formulas 
 - $\mathbb{R}$: Real numbers
 - $\mathbb{Z}$: Integers
 - $\mathbb{C}$: Complex numbers
-
+- $j$ — imaginary unit, $j^2=-1$; $1/j=-j$
 ---
 
 ## Complete Reference Table
@@ -179,11 +179,11 @@ $$
 ### 11. Complex Continuation and Trigonometry
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
-| $z(t) = \frac{1}{u + it} = \frac{u - it}{u^2 + t^2}$ | Complex KMR flow (imaginary parameter $K=it$) | 22.1 |
+| $z(t) = \frac{1}{u + jt} = \frac{u - it}{u^2 + t^2}$ | Complex KMR flow (imaginary parameter $K=jt$) | 22.1 |
 | $\left( \mathop{\mathrm{Re}} z - \frac{1}{2u} \right)^2 + (\mathop{\mathrm{Im}} z)^2 = \left( \frac{1}{2u} \right)^2$ | Circle invariant in the complex plane | 22.2 |
 | $R = \frac{1}{2u}$ | Radius of the complex circle | 22.2 |
 | $\cos t = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin t = \frac{t}{\sqrt{u^2 + t^2}}$ | Sine and cosine as rational projections of the flow | 22.3 |
-| $\frac{z(t)}{\lvert z(t) \rvert} = e^{-i\arctan(t/u)}$ | Euler's formula as polar form of the chain | 22.4 |
+| $\frac{z(t)}{\lvert z(t) \rvert} = e^{-j\arctan(t/u)}$ | Euler's formula as polar form of the chain | 22.4 |
 
 ---
 
