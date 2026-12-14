@@ -35,6 +35,8 @@ Before the complex continuation, §22.0 establishes the algebraic origin of the 
 
 ## 22.0. The Flow Equation and the Algebraic Origin of $j$
 
+**Notation.** Throughout this section we write $j$ for the imaginary unit, with $j^2=-1$. This agrees with the convention used in S_00009, S_00020, and S_00021. The symbol $i$ is reserved in the repository for indices (chain step, iteration number), so $j$ is used for the imaginary unit to avoid collision. In the Python reference (§22.7), the built-in `1j` is the same algebraic symbol $j$.
+
 ### 22.0.1. The direct flow and its equation
 
 For a fixed real $A$, the direct KMR flow is the one-parameter family of transformations
@@ -366,9 +368,13 @@ def trig_projection(u: float, t: float) -> Tuple[float, float]:
 
 ## 22.8. Two Branches of the Square Root and the Multiplicity of $K$
 
+Here $z^{*}$ denotes the complex conjugate of $z$.
+
 ### 22.8.1. Inverse map for a fixed target
 
-Let $A\neq 0$ and let $X\neq 0$ be a target value. From
+Let $A\neq 0$ and let $X\neq 0$ be a target value. 
+The targets used below are $X=\pm j$ with real $A\neq 0$; hence $X\neq 0$ and $X\neq A$, so the divisions in (22.8.1) are legitimate.
+From
 
 $$
 X=A\odot K=\frac{A}{1+AK}
@@ -537,4 +543,5 @@ The algebraic origin of $j$ and the inverse multiplicity can be summarized as fo
 | Difference | $K(-j)-K(j)=2j$ |
 | Derivative at both targets | $X'=1$ |
 
+The difference $K(-j)-K(j)=2j$ shows that switching between the two branches is a purely imaginary shift of the chain parameter by $2j$.
 Thus the appearance of $j$ is forced by the sign of the right-hand side of the flow equation, and the two branches of $\sqrt{-1}$ produce two distinct inverse parameters, not four.
