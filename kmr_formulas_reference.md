@@ -19,6 +19,7 @@ This document provides a comprehensive reference of all properties and formulas 
 - $\mathbb{Z}$: Integers
 - $\mathbb{C}$: Complex numbers
 - $j$ — imaginary unit, $j^2=-1$; $1/j=-j$
+- $\bar{z}$ — complex conjugate of $z$; $\bar{j}=-j$, and for $A\in\mathbb{R}$ one has $\overline{1/A}=1/A$
 ---
 
 ## Complete Reference Table
@@ -209,10 +210,8 @@ $$
 | $K = j - \frac{1}{A}$ | Simplified value for targets $-j$ and $1/j$ | 22.8.3 |
 | $\left(j - \frac{1}{A}\right) - \left(-j - \frac{1}{A}\right) = 2j$ | Difference between the two distinct parameters | 22.8.4 |
 | $X' = -X^2 = 1$ at $X = \pm j$ | Same derivative at both targets | 22.8.4 |
-| $\mathrm{conj}\!\left(j - \frac{1}{A}\right) = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugation maps branch $X=j$ to branch $X=-j$ (not equality of the two branches) | 22.8.4 |
-| $\mathrm{conj}\!\bigl(-(A\odot j)^{-1}\bigr) = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugation maps KMR form of branch $X=j$ to branch $X=-j$ | 22.8.4 |
-| $\overline{j - \frac{1}{A}} = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugation (overline) maps branch $X=j$ to branch $X=-j$ (not equality of the two branches) | 22.8.4 |
-| $\overline{-(A\odot j)^{-1}} = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugation (overline) maps KMR form of branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $K_j = j - \frac{1}{A}$, $\bar{K_j} = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugate pair: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $K_j = -(A\odot j)^{-1}$, $\bar{K_j} = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugate pair in KMR form: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
 ---
 
 ## Domain Restrictions and Singularities
