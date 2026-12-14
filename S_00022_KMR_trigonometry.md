@@ -248,7 +248,7 @@ The point $z(t)$ therefore describes a perfect circle in the complex plane with 
 Classical $\sin$ and $\cos$ are rational projections of the complex KMR flow. Put
 
 $$
-\theta(t)=\operatorname{atan2}(t,u),
+\theta(t)=\mathrm{atan2}(t,u),
 $$
 
 so that $\theta(t)\in(-\pi,\pi]$ and $\theta(t)=\arctan(t/u)$ when $u>0$. Then
@@ -267,7 +267,7 @@ In other words, trigonometry is not introduced from outside — circular rotatio
 Let
 
 $$
-\theta(t)=\operatorname{atan2}(t,u)
+\theta(t)=\mathrm{atan2}(t,u)
 $$
 
 (with $\theta(t)=\arctan(t/u)$ when $u>0$). The complex flow can be written
@@ -295,7 +295,7 @@ $$
 In the polar form, $\theta(t)$ is replaced by
 
 $$
-\theta(nt)=\operatorname{atan2}(nt,u).
+\theta(t)=\mathrm{atan2}(nt,u).
 $$
 
 Note that in general $\theta(nt)\neq n\theta(t)$: the parameter is additive, the angle is not. The chain analogue of de Moivre's formula therefore holds at the level of parameter addition, not at the level of angle multiplication.
