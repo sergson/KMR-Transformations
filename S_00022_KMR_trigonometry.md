@@ -318,8 +318,8 @@ Trigonometry is not an external import. It is what the KMR chain looks like when
 | Complex flow | $z(t)=\dfrac{1}{u+jt}$ |
 | Components | $\mathop{\mathrm{Re}} z=\dfrac{u}{u^2+t^2},\quad \mathop{\mathrm{Im}} z=-\dfrac{t}{u^2+t^2}$ |
 | Circle radius | $R=\dfrac{1}{2\lvert u\rvert}$ |
-| Projections | $\cos\theta=\dfrac{u}{\sqrt{u^2+t^2}},\quad \sin\theta=\dfrac{t}{\sqrt{u^2+t^2}},\quad \theta=\operatorname{atan2}(t,u)$ |
-| Euler form | $z/\lvert z\rvert=e^{-j\theta},\quad \theta=\operatorname{atan2}(t,u)$ |
+| Projections | $\cos\theta=\dfrac{u}{\sqrt{u^2+t^2}},\quad \sin\theta=\dfrac{t}{\sqrt{u^2+t^2}},\quad \theta=\mathrm{atan2}(t,u)$ |
+| Euler form | $z/\lvert z\rvert=e^{-j\theta},\quad \theta=\mathrm{atan2}(t,u)$ |
 
 ## 22.7. Python Reference
 
