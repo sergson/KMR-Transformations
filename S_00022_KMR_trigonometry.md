@@ -239,7 +239,7 @@ $$
 =\left(\frac{1}{2u}\right)^2.
 $$
 
-The point $z(t)$ therefore describes a perfect circle in the complex plane with radius $R=1/(2u)$, centered at $(1/(2u),0)$.
+The point $z(t)$ therefore describes a perfect circle in the complex plane with radius $R=1/(2|u|)$, centered at $(1/(2u),0)$, provided $u\neq 0$. (At $u=0$ the flow reduces to $z(t)=-j/t$ on the imaginary axis, and the circle form degenerates.)
 
 **Contrast with real 2D.** The real 2D cross-chain of S_00021 preserves a quadratic form of signature $(+,-)$, giving hyperbolas. The complex chain here preserves a form of signature $(+,+)$, giving circles. The transition is exactly the replacement of a real parameter by a purely imaginary one.
 
@@ -248,10 +248,10 @@ The point $z(t)$ therefore describes a perfect circle in the complex plane with 
 Classical $\sin$ and $\cos$ are rational projections of the complex KMR flow. Put
 
 $$
-\theta(t)=\arctan(t/u).
+\theta(t)=\operatorname{atan2}(t,u),
 $$
 
-Then
+so that $\theta(t)\in(-\pi,\pi]$ and $\theta(t)=\arctan(t/u)$ when $u>0$. Then
 
 $$
 \cos\theta(t)=\frac{u}{\sqrt{u^2+t^2}},
@@ -259,17 +259,18 @@ $$
 \sin\theta(t)=\frac{t}{\sqrt{u^2+t^2}}.
 $$
 
-These expressions are exactly the normalizations of $\mathop{\mathrm{Re}} z$ and $-\mathop{\mathrm{Im}} z$ by the modulus $|z|=1/\sqrt{u^2+t^2}$ (not by the circle radius $R=1/(2u)$ from §22.2). In other words, trigonometry is not introduced from outside — circular rotation is born from the division operation of the complex projective Abel basis, i.e. from an **imaginary-parameter chain**.
+These expressions are exactly the normalizations of $\mathop{\mathrm{Re}} z$ and $-\mathop{\mathrm{Im}} z$ by the modulus $|z|=1/\sqrt{u^2+t^2}$ (not by the circle radius $R=1/(2|u|)$ from §22.2).
+In other words, trigonometry is not introduced from outside — circular rotation is born from the division operation of the complex projective Abel basis, i.e. from an **imaginary-parameter chain**.
 
 ## 22.4. Relation to Euler's Formula
 
 Let
 
 $$
-\theta(t)=\arctan(t/u).
+\theta(t)=\operatorname{atan2}(t,u)
 $$
 
-The complex flow can be written
+(with $\theta(t)=\arctan(t/u)$ when $u>0$). The complex flow can be written
 
 $$
 z(t)=\frac{1}{u+jt}
@@ -281,8 +282,6 @@ Equivalently,
 
 $$
 \frac{z(t)}{|z(t)|}=e^{-j\theta(t)},
-\qquad
-\theta(t)=\arctan(t/u),
 $$
 
 so the complex chain of parameter $jt$ is a rotation by angle $\theta(t)$. Euler's formula is thus the polar form of the KMR complex chain; the Möbius step $x\odot(jt)$ and the rotation $e^{-j\theta(t)}$ are two views of the same object.
@@ -296,10 +295,10 @@ $$
 In the polar form, $\theta(t)$ is replaced by
 
 $$
-\theta(nt)=\arctan(nt/u).
+\theta(nt)=\operatorname{atan2}(nt,u).
 $$
 
-This is the chain-algebraic content of de Moivre's formula: homogeneous collapse in the complex chain is parameter addition in the tangent parametrization.
+Note that in general $\theta(nt)\neq n\theta(t)$: the parameter is additive, the angle is not. The chain analogue of de Moivre's formula therefore holds at the level of parameter addition, not at the level of angle multiplication.
 
 ## 22.5. Conclusion
 
@@ -308,7 +307,7 @@ Complexifying the KMR chain parameter produces:
 - a perfect circle in the complex plane (§22.2);
 - classical $\sin,\cos$ as rational projections of the flow (§22.3);
 - Euler's formula as the polar form of the chain (§22.4);
-- the chain analogue of de Moivre's formula: iteration adds the parameter $jt\mapsto jnt$, which is parameter addition in the tangent parametrization (§22.4).
+- the chain analogue of de Moivre's formula: iteration adds the parameter $jt\mapsto jnt$, which is parameter addition in the tangent parametrization (§22.4). This is not the angle law $\theta\mapsto n\theta$; in general $\theta(nt)\neq n\theta(t)$.
 
 Trigonometry is not an external import. It is what the KMR chain looks like when the parameter is imaginary.
 
@@ -318,9 +317,9 @@ Trigonometry is not an external import. It is what the KMR chain looks like when
 | :--- | :--- |
 | Complex flow | $z(t)=\dfrac{1}{u+jt}$ |
 | Components | $\mathop{\mathrm{Re}} z=\dfrac{u}{u^2+t^2},\quad \mathop{\mathrm{Im}} z=-\dfrac{t}{u^2+t^2}$ |
-| Circle radius | $R=\dfrac{1}{2u}$ |
-| Projections | $\cos\theta=\dfrac{u}{\sqrt{u^2+t^2}},\quad \sin\theta=\dfrac{t}{\sqrt{u^2+t^2}},\quad \theta=\arctan(t/u)$ |
-| Euler form | $z/\lvert z\rvert=e^{-j\arctan(t/u)}$ |
+| Circle radius | $R=\dfrac{1}{2\lvert u\rvert}$ |
+| Projections | $\cos\theta=\dfrac{u}{\sqrt{u^2+t^2}},\quad \sin\theta=\dfrac{t}{\sqrt{u^2+t^2}},\quad \theta=\operatorname{atan2}(t,u)$ |
+| Euler form | $z/\lvert z\rvert=e^{-j\theta},\quad \theta=\operatorname{atan2}(t,u)$ |
 
 ## 22.7. Python Reference
 
