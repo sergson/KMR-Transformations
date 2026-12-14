@@ -209,8 +209,10 @@ $$
 | $K = j - \frac{1}{A}$ | Simplified value for targets $-j$ and $1/j$ | 22.8.3 |
 | $\left(j - \frac{1}{A}\right) - \left(-j - \frac{1}{A}\right) = 2j$ | Difference between the two distinct parameters | 22.8.4 |
 | $X' = -X^2 = 1$ at $X = \pm j$ | Same derivative at both targets | 22.8.4 |
-| $\left(j - \frac{1}{A}\right)^{*} = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugate symmetry in simplified form; $z^{*}$ = complex conjugate | 22.8.4 |
-| $\bigl(-(A\odot j)^{-1}\bigr)^{*} = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugate symmetry in KMR form | 22.8.4 |
+| $\mathrm{conj}\!\left(j - \frac{1}{A}\right) = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugation maps branch $X=j$ to branch $X=-j$ (not equality of the two branches) | 22.8.4 |
+| $\mathrm{conj}\!\bigl(-(A\odot j)^{-1}\bigr) = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugation maps KMR form of branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $\overline{j - \frac{1}{A}} = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugation (overline) maps branch $X=j$ to branch $X=-j$ (not equality of the two branches) | 22.8.4 |
+| $\overline{-(A\odot j)^{-1}} = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugation (overline) maps KMR form of branch $X=j$ to branch $X=-j$ | 22.8.4 |
 ---
 
 ## Domain Restrictions and Singularities
