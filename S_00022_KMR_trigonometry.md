@@ -32,6 +32,7 @@ $$
 i.e. the trajectory of $X$ as the chain parameter $K$ varies. Trigonometry is not imported from outside: it is born from the division operation of the complex projective Abel basis. The construction is self-contained and requires only the chain algebra of S_00020.
 
 Before the complex continuation, §22.0 establishes the algebraic origin of the imaginary unit $j$. The direct KMR flow satisfies $X'=-X^2$ (S_00009, §9.3). For real $X$, $X'\le 0$; a positive derivative requires $X^2<0$. Extending the value domain by a symbol $j$ with $j^2=-1$ gives $X=\pm j\sqrt{X'}$, i.e. the two branches of the square root of a negative number. §22.8 shows that for each fixed equation ($A\odot K=X$ or $A\oslash K=X$) the four formal targets $j,-j,1/j,-1/j$ collapse to two distinct values, and hence produce exactly two distinct inverse parameters $K$.
+
 ## 22.0. The Flow Equation and the Algebraic Origin of $j$
 
 **Notation.** Throughout this section we write $j$ for the imaginary unit, with $j^2=-1$. This agrees with the convention used in S_00009, S_00020, and S_00021. The symbol $i$ is reserved in the repository for indices (chain step, iteration number), so $j$ is used for the imaginary unit to avoid collision. In the Python reference (§22.7), the built-in `1j` is the same algebraic symbol $j$.
@@ -367,7 +368,7 @@ def trig_projection(u: float, t: float) -> Tuple[float, float]:
 
 ## 22.8. Two Branches of the Square Root and the Multiplicity of $K$
 
-Here $z^{*}$ denotes the complex conjugate of $z$.
+Here $\overline{z}$ denotes the complex conjugate of $z$.
 
 ### 22.8.1. Inverse map for a fixed target
 
@@ -564,7 +565,7 @@ $$
 X'=-X^2=1,
 $$
 
-so both direct inverse parameters correspond to the same positive derivative $X'=1$.
+so both inverse parameters of the direct equation correspond to the same positive derivative $X'=1$.
 
 For the inverse operator $A\oslash K=X$ the flow equation has the opposite sign,
 
@@ -572,7 +573,7 @@ $$
 X'=X^2=-1,
 $$
 
-so both inverse parameters correspond to the same negative derivative $X'=-1$.
+so both inverse parameters of the inverse equation correspond to the same negative derivative $X'=-1$.
 
 2. **Conjugate symmetry for real $A$.** If $A\in\mathbb{R}$, then conjugation acts as $j\mapsto -j$ and fixes $1/A$. Hence for the direct equation $A\odot K=X$:
 
@@ -598,7 +599,7 @@ K_-^{\odot} - K_+^{\odot}
 = 2j \neq 0.
 $$
 
-3. **Branch selection.** The condition $X'=1$ fixes $X^2=-1$ but not the sign of $X$. The target specification chooses either $X=+j$ or $X=-j$. The inverse map then gives two distinct $K$: $K_+$ for $X=+j$ and $K_-$ for $X=-j$.
+3. **Branch selection.** For the direct equation $A\odot K=X$, the condition $X'=1$ fixes $X^2=-1$ but not the sign of $X$. For the inverse equation $A\oslash K=X$, the condition $X'=-1$ likewise fixes $X^2=-1$. In both cases the target specification chooses either $X=+j$ or $X=-j$, and the inverse map then gives two distinct parameters: $K_+^{\odot},K_-^{\odot}$ for the direct equation and $K_+^{\oslash},K_-^{\oslash}$ for the inverse equation.
 
 4. **Imaginary shift.** For the direct equation $A\odot K=X$ the two parameters differ by
 
