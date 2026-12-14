@@ -198,13 +198,13 @@ $$
 | $1/j = -j$, $-1/j = j$ | Identifications of the two branches | 22.0.4 |
 | $K = -\bigl(A \oslash \tfrac{1}{X}\bigr)^{-1}$ | Inverse map via $\oslash$ | 22.8.1 |
 | $K = -\bigl(A \odot (-\tfrac{1}{X})\bigr)^{-1}$ | Inverse map via $\odot$ | 22.8.1 |
-| $K = -\bigl(A \oslash (-j)\bigr)^{-1}$ | Case 1: target $X = j$, via $\oslash$ | 22.8.3 |
+| $K = \bigl(A \oslash (-j)\bigr)^{-1}$ | Case 1: target $X = j$, via $\oslash$ | 22.8.3 |
 | $K = -\bigl(A \odot j\bigr)^{-1}$ | Case 2: target $X = j$, via $\odot$ | 22.8.3 |
-| $K = -\bigl(A \oslash j\bigr)^{-1}$ | Case 3: target $X = -j$, via $\oslash$ | 22.8.3 |
+| $K = \bigl(A \oslash j\bigr)^{-1}$ | Case 3: target $X = -j$, via $\oslash$ | 22.8.3 |
 | $K = -\bigl(A \odot (-j)\bigr)^{-1}$ | Case 4: target $X = -j$, via $\odot$ | 22.8.3 |
-| $K = -\bigl(A \oslash j\bigr)^{-1}$ | Case 5: target $X = 1/j$, via $\oslash$ (same as case 3) | 22.8.3 |
+| $K = \bigl(A \oslash j\bigr)^{-1}$ | Case 5: target $X = 1/j$, via $\oslash$ (same as case 3) | 22.8.3 |
 | $K = -\bigl(A \odot (-j)\bigr)^{-1}$ | Case 6: target $X = 1/j$, via $\odot$ (same as case 4) | 22.8.3 |
-| $K = -\bigl(A \oslash (-j)\bigr)^{-1}$ | Case 7: target $X = -1/j$, via $\oslash$ (same as case 1) | 22.8.3 |
+| $K = \bigl(A \oslash (-j)\bigr)^{-1}$ | Case 7: target $X = -1/j$, via $\oslash$ (same as case 1) | 22.8.3 |
 | $K = -\bigl(A \odot j\bigr)^{-1}$ | Case 8: target $X = -1/j$, via $\odot$ (same as case 2) | 22.8.3 |
 | $K = -j - \frac{1}{A}$ | Simplified value for targets $j$ and $-1/j$ | 22.8.3 |
 | $K = j - \frac{1}{A}$ | Simplified value for targets $-j$ and $1/j$ | 22.8.3 |
