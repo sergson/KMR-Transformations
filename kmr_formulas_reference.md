@@ -190,28 +190,33 @@ $$
 
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
-| $X' = -X^2$, $X = A \odot K$ | Flow equation in target variable (see §4) | 22.0.1 |
+| $X' = -X^2,\; X = A \odot K$ | Flow equation in target variable (see §4) | 22.0.1 |
 | $X' \le 0$ for $X \in \mathbb{R}$ | Real trajectories are non-increasing | 22.0.2 |
 | $X' > 0 \Rightarrow X^2 = -X' < 0$ | Positive derivative forces negative $X^2$ | 22.0.3 |
-| $X^2 = -X'$, $X = \pm j\sqrt{X'}$ | Two branches of the square root (for $X' > 0$) | 22.0.2 |
-| $X = \pm j$, $X' = 1$ | Two roots of $X^2 = -1$ with unit slope | 22.0.3, 22.0.4 |
-| $1/j = -j$, $-1/j = j$ | Identifications of the two branches | 22.0.4 |
-| $K = -\bigl(A \oslash \tfrac{1}{X}\bigr)^{-1}$ | Inverse map via $\oslash$ | 22.8.1 |
-| $K = -\bigl(A \odot (-\tfrac{1}{X})\bigr)^{-1}$ | Inverse map via $\odot$ | 22.8.1 |
-| $K = \bigl(A \oslash (-j)\bigr)^{-1}$ | Case 1: target $X = j$, via $\oslash$ | 22.8.3 |
-| $K = -\bigl(A \odot j\bigr)^{-1}$ | Case 2: target $X = j$, via $\odot$ | 22.8.3 |
-| $K = \bigl(A \oslash j\bigr)^{-1}$ | Case 3: target $X = -j$, via $\oslash$ | 22.8.3 |
-| $K = -\bigl(A \odot (-j)\bigr)^{-1}$ | Case 4: target $X = -j$, via $\odot$ | 22.8.3 |
-| $K = \bigl(A \oslash j\bigr)^{-1}$ | Case 5: target $X = 1/j$, via $\oslash$ (same as case 3) | 22.8.3 |
-| $K = -\bigl(A \odot (-j)\bigr)^{-1}$ | Case 6: target $X = 1/j$, via $\odot$ (same as case 4) | 22.8.3 |
-| $K = \bigl(A \oslash (-j)\bigr)^{-1}$ | Case 7: target $X = -1/j$, via $\oslash$ (same as case 1) | 22.8.3 |
-| $K = -\bigl(A \odot j\bigr)^{-1}$ | Case 8: target $X = -1/j$, via $\odot$ (same as case 2) | 22.8.3 |
-| $K = -j - \frac{1}{A}$ | Simplified value for targets $j$ and $-1/j$ | 22.8.3 |
-| $K = j - \frac{1}{A}$ | Simplified value for targets $-j$ and $1/j$ | 22.8.3 |
-| $\left(j - \frac{1}{A}\right) - \left(-j - \frac{1}{A}\right) = 2j$ | Difference between the two distinct parameters | 22.8.4 |
+| $X^2 = -X',\; X = \pm j\sqrt{X'}$ | Two branches of the square root for $X' > 0$ | 22.0.2 |
+| $X = \pm j,\; X' = 1$ | Two roots of $X^2 = -1$ with unit slope | 22.0.3, 22.0.4 |
+| $1/j = -j,\; -1/j = j$ | Identifications of the two branches | 22.0.4 |
+| $K = \bigl(A \oslash \tfrac{1}{X}\bigr)^{-1} = \dfrac{1}{A} - \dfrac{1}{X}$ | Inverse map via $\oslash$ (corrected) | 22.8.1 |
+| $K = -\bigl(A \odot (-\tfrac{1}{X})\bigr)^{-1} = \dfrac{1}{X} - \dfrac{1}{A}$ | Inverse map via $\odot$ | 22.8.1 |
+| $K = \bigl(A \oslash (-j)\bigr)^{-1} = j + \dfrac{1}{A}$ | Case 1: target $X = j$, via $\oslash$ | 22.8.3 |
+| $K = -\bigl(A \odot j\bigr)^{-1} = -j - \dfrac{1}{A}$ | Case 2: target $X = j$, via $\odot$ | 22.8.3 |
+| $K = \bigl(A \oslash j\bigr)^{-1} = \dfrac{1}{A} - j$ | Case 3: target $X = -j$, via $\oslash$ | 22.8.3 |
+| $K = -\bigl(A \odot (-j)\bigr)^{-1} = j - \dfrac{1}{A}$ | Case 4: target $X = -j$, via $\odot$ | 22.8.3 |
+| $K = \bigl(A \oslash j\bigr)^{-1} = \dfrac{1}{A} - j$ | Case 5: target $X = 1/j = -j$, via $\oslash$ (same as Case 3) | 22.8.3 |
+| $K = -\bigl(A \odot (-j)\bigr)^{-1} = j - \dfrac{1}{A}$ | Case 6: target $X = 1/j = -j$, via $\odot$ (same as Case 4) | 22.8.3 |
+| $K = \bigl(A \oslash (-j)\bigr)^{-1} = j + \dfrac{1}{A}$ | Case 7: target $X = -1/j = j$, via $\oslash$ (same as Case 1) | 22.8.3 |
+| $K = -\bigl(A \odot j\bigr)^{-1} = -j - \dfrac{1}{A}$ | Case 8: target $X = -1/j = j$, via $\odot$ (same as Case 2) | 22.8.3 |
+| $K = -j - \dfrac{1}{A}$ | Simplified value via $\odot$ for targets $X=j$ and $X=-1/j$ | 22.8.3 |
+| $K = j - \dfrac{1}{A}$ | Simplified value via $\odot$ for targets $X=-j$ and $X=1/j$ | 22.8.3 |
+| $K = j + \dfrac{1}{A}$ | Simplified value via $\oslash$ for targets $X=j$ and $X=-1/j$ | 22.8.3 |
+| $K = \dfrac{1}{A} - j$ | Simplified value via $\oslash$ for targets $X=-j$ and $X=1/j$ | 22.8.3 |
+| $\left(j - \dfrac{1}{A}\right) - \left(-j - \dfrac{1}{A}\right) = 2j$ | Difference between the two distinct parameters via $\odot$ | 22.8.4 |
+| $\left(j + \dfrac{1}{A}\right) - \left(\dfrac{1}{A} - j\right) = 2j$ | Difference between the two distinct parameters via $\oslash$ | 22.8.4 |
 | $X' = -X^2 = 1$ at $X = \pm j$ | Same derivative at both targets | 22.8.4 |
-| $K_j = j - \frac{1}{A}$, $\bar{K_j} = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugate pair: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
-| $K_j = -(A\odot j)^{-1}$, $\bar{K_j} = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugate pair in KMR form: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $K_j = -j - \dfrac{1}{A},\quad \bar K_j = j - \dfrac{1}{A}$ for $A \in \mathbb{R}$ | Conjugate pair via $\odot$: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $K_j = -(A \odot j)^{-1},\quad \bar K_j = -(A \odot (-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugate pair via $\odot$ in KMR form | 22.8.4 |
+| $K_j = j + \dfrac{1}{A},\quad \bar K_j = \dfrac{1}{A} - j$ for $A \in \mathbb{R}$ | Conjugate pair via $\oslash$: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $K_j = (A \oslash (-j))^{-1},\quad \bar K_j = (A \oslash j)^{-1}$ for $A \in \mathbb{R}$ | Conjugate pair via $\oslash$ in KMR form | 22.8.4 |
 ---
 
 ## Domain Restrictions and Singularities
