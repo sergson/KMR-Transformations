@@ -183,35 +183,41 @@ $$
 | $z(t) = \frac{1}{u + jt} = \frac{u - jt}{u^2 + t^2}$ | Complex KMR flow (imaginary parameter $K=jt$) | 22.1 |
 | $\left( \mathop{\mathrm{Re}} z - \frac{1}{2u} \right)^2 + (\mathop{\mathrm{Im}} z)^2 = \left( \frac{1}{2u} \right)^2$ | Circle invariant in the complex plane | 22.2 |
 | $R = \frac{1}{2u}$ | Radius of the complex circle | 22.2 |
-| $\cos t = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin t = \frac{t}{\sqrt{u^2 + t^2}}$ | Sine and cosine as rational projections of the flow | 22.3 |
+| $\cos\theta = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin\theta = \frac{t}{\sqrt{u^2 + t^2}}, \quad \theta = \arctan(t/u)$ | Sine and cosine as rational projections of the flow | 22.3 |
 | $\frac{z(t)}{\lvert z(t) \rvert} = e^{-j\arctan(t/u)}$ | Euler's formula as polar form of the chain | 22.4 |
 
 ### 11b. Algebraic Origin of j and Inverse Multiplicity (S_00022)
 
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
-| $X' = -X^2$, $X = A \odot K$ | Flow equation in target variable (see §4) | 22.0.1 |
+| $X' = -X^2,\; X = A \odot K$ | Flow equation in target variable (see §4) | 22.0.1 |
 | $X' \le 0$ for $X \in \mathbb{R}$ | Real trajectories are non-increasing | 22.0.2 |
 | $X' > 0 \Rightarrow X^2 = -X' < 0$ | Positive derivative forces negative $X^2$ | 22.0.3 |
-| $X^2 = -X'$, $X = \pm j\sqrt{X'}$ | Two branches of the square root (for $X' > 0$) | 22.0.2 |
-| $X = \pm j$, $X' = 1$ | Two roots of $X^2 = -1$ with unit slope | 22.0.3, 22.0.4 |
-| $1/j = -j$, $-1/j = j$ | Identifications of the two branches | 22.0.4 |
-| $K = -\bigl(A \oslash \tfrac{1}{X}\bigr)^{-1}$ | Inverse map via $\oslash$ | 22.8.1 |
-| $K = -\bigl(A \odot (-\tfrac{1}{X})\bigr)^{-1}$ | Inverse map via $\odot$ | 22.8.1 |
-| $K = \bigl(A \oslash (-j)\bigr)^{-1}$ | Case 1: target $X = j$, via $\oslash$ | 22.8.3 |
-| $K = -\bigl(A \odot j\bigr)^{-1}$ | Case 2: target $X = j$, via $\odot$ | 22.8.3 |
-| $K = \bigl(A \oslash j\bigr)^{-1}$ | Case 3: target $X = -j$, via $\oslash$ | 22.8.3 |
-| $K = -\bigl(A \odot (-j)\bigr)^{-1}$ | Case 4: target $X = -j$, via $\odot$ | 22.8.3 |
-| $K = \bigl(A \oslash j\bigr)^{-1}$ | Case 5: target $X = 1/j$, via $\oslash$ (same as case 3) | 22.8.3 |
-| $K = -\bigl(A \odot (-j)\bigr)^{-1}$ | Case 6: target $X = 1/j$, via $\odot$ (same as case 4) | 22.8.3 |
-| $K = \bigl(A \oslash (-j)\bigr)^{-1}$ | Case 7: target $X = -1/j$, via $\oslash$ (same as case 1) | 22.8.3 |
-| $K = -\bigl(A \odot j\bigr)^{-1}$ | Case 8: target $X = -1/j$, via $\odot$ (same as case 2) | 22.8.3 |
-| $K = -j - \frac{1}{A}$ | Simplified value for targets $j$ and $-1/j$ | 22.8.3 |
-| $K = j - \frac{1}{A}$ | Simplified value for targets $-j$ and $1/j$ | 22.8.3 |
-| $\left(j - \frac{1}{A}\right) - \left(-j - \frac{1}{A}\right) = 2j$ | Difference between the two distinct parameters | 22.8.4 |
-| $X' = -X^2 = 1$ at $X = \pm j$ | Same derivative at both targets | 22.8.4 |
-| $K_j = j - \frac{1}{A}$, $\bar{K_j} = -j - \frac{1}{A}$ for $A \in \mathbb{R}$ | Conjugate pair: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
-| $K_j = -(A\odot j)^{-1}$, $\bar{K_j} = -(A\odot(-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugate pair in KMR form: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $X^2 = -X',\; X = \pm j\sqrt{X'}$ | Two branches of the square root for $X' > 0$ | 22.0.2 |
+| $X = \pm j,\; X' = 1$ | Two roots of $X^2 = -1$ with unit slope | 22.0.3, 22.0.4 |
+| $1/j = -j,\; -1/j = j$ | Identifications of the two branches | 22.0.4 |
+| $K = \bigl(A \oslash \tfrac{1}{X}\bigr)^{-1} = \dfrac{1}{A} - \dfrac{1}{X}$ | Inverse map via $\oslash$ (corrected) | 22.8.1 |
+| $K = -\bigl(A \odot (-\tfrac{1}{X})\bigr)^{-1} = \dfrac{1}{X} - \dfrac{1}{A}$ | Inverse map via $\odot$ | 22.8.1 |
+| $K = \bigl(A \oslash (-j)\bigr)^{-1} = j + \dfrac{1}{A}$ | Case 1: target $X = j$, via $\oslash$ | 22.8.3 |
+| $K = -\bigl(A \odot j\bigr)^{-1} = -j - \dfrac{1}{A}$ | Case 2: target $X = j$, via $\odot$ | 22.8.3 |
+| $K = \bigl(A \oslash j\bigr)^{-1} = \dfrac{1}{A} - j$ | Case 3: target $X = -j$, via $\oslash$ | 22.8.3 |
+| $K = -\bigl(A \odot (-j)\bigr)^{-1} = j - \dfrac{1}{A}$ | Case 4: target $X = -j$, via $\odot$ | 22.8.3 |
+| $K = \bigl(A \oslash j\bigr)^{-1} = \dfrac{1}{A} - j$ | Case 5: target $X = 1/j = -j$, via $\oslash$ (same as Case 3) | 22.8.3 |
+| $K = -\bigl(A \odot (-j)\bigr)^{-1} = j - \dfrac{1}{A}$ | Case 6: target $X = 1/j = -j$, via $\odot$ (same as Case 4) | 22.8.3 |
+| $K = \bigl(A \oslash (-j)\bigr)^{-1} = j + \dfrac{1}{A}$ | Case 7: target $X = -1/j = j$, via $\oslash$ (same as Case 1) | 22.8.3 |
+| $K = -\bigl(A \odot j\bigr)^{-1} = -j - \dfrac{1}{A}$ | Case 8: target $X = -1/j = j$, via $\odot$ (same as Case 2) | 22.8.3 |
+| $K = -j - \dfrac{1}{A}$ | Simplified value via $\odot$ for targets $X=j$ and $X=-1/j$ | 22.8.3 |
+| $K = j - \dfrac{1}{A}$ | Simplified value via $\odot$ for targets $X=-j$ and $X=1/j$ | 22.8.3 |
+| $K = j + \dfrac{1}{A}$ | Simplified value via $\oslash$ for targets $X=j$ and $X=-1/j$ | 22.8.3 |
+| $K = \dfrac{1}{A} - j$ | Simplified value via $\oslash$ for targets $X=-j$ and $X=1/j$ | 22.8.3 |
+| $\left(j - \dfrac{1}{A}\right) - \left(-j - \dfrac{1}{A}\right) = 2j$ | Difference between the two distinct parameters via $\odot$ | 22.8.4 |
+| $\left(j + \dfrac{1}{A}\right) - \left(\dfrac{1}{A} - j\right) = 2j$ | Difference between the two distinct parameters via $\oslash$ | 22.8.4 |
+| $X' = -X^2 = 1$ at $X = \pm j$ | Same positive derivative at both targets for the direct operator $A\odot K=X$ | 22.8.4 |
+| $X' = X^2 = -1$ at $X = \pm j$ | Same negative derivative at both targets for the inverse operator $A\oslash K=X$ | 22.8.4 |
+| $K_j = -j - \dfrac{1}{A},\quad \bar K_j = j - \dfrac{1}{A}$ for $A \in \mathbb{R}$ | Conjugate pair via $\odot$: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $K_j = -(A \odot j)^{-1},\quad \bar K_j = -(A \odot (-j))^{-1}$ for $A \in \mathbb{R}$ | Conjugate pair via $\odot$ in KMR form | 22.8.4 |
+| $K_j = j + \dfrac{1}{A},\quad \bar K_j = \dfrac{1}{A} - j$ for $A \in \mathbb{R}$ | Conjugate pair via $\oslash$: bar maps branch $X=j$ to branch $X=-j$ | 22.8.4 |
+| $K_j = (A \oslash (-j))^{-1},\quad \bar K_j = (A \oslash j)^{-1}$ for $A \in \mathbb{R}$ | Conjugate pair via $\oslash$ in KMR form | 22.8.4 |
 ---
 
 ## Domain Restrictions and Singularities
@@ -272,7 +278,7 @@ Real cross-modulation yields:
 - Spherical invariant $u_1^2+u_2^2+u_3^2=C$ is strictly impossible for real modulations. (Section 21.2, 21.3)
 
 ### Theorem 9 (Genesis of Trigonometry)
-Complexification of the chain parameter ($K=jt$) moves the atom into the elliptic class. The complex flow $z(t) = 1/(u+jt)$ preserves a quadratic form of signature $(+,+)$, producing a circle of radius $R=1/(2u)$. Sine and cosine are rational projections of this complex chain. The imaginary unit $j$ is not postulated: it is forced by the flow equation $X'=-X^2$ — for real $X$ one has $X'\le 0$, and a positive derivative $X'=c>0$ requires $X^2=-c<0$, giving $X=\pm j\sqrt{c}$. At $c=1$ the equation $X^2=-1$ has exactly two roots $X=\pm j$, which yield exactly two distinct inverse parameters $K(j)=-j-1/A$ and $K(-j)=j-1/A$, differing by $2j$. (Sections 22.0, 22.8)
+Complexification of the chain parameter ($K=jt$) moves the atom into the elliptic class. The complex flow $z(t) = 1/(u+jt)$ preserves a quadratic form of signature $(+,+)$, producing a circle of radius $R=1/(2u)$. Sine and cosine are rational projections of this complex chain. The imaginary unit $j$ is not postulated: it is forced by the flow equation $X'=-X^2$ — for real $X$ one has $X'\le 0$, and a positive derivative $X'=c>0$ requires $X^2=-c<0$, giving $X=\pm j\sqrt{c}$. At $c=1$ the equation $X^2=-1$ has exactly two roots $X=\pm j$, which yield exactly two distinct inverse parameters for each fixed equation: for $A\odot K=X$ they are $K^{\odot}(j)=-j-1/A$ and $K^{\odot}(-j)=j-1/A$; for $A\oslash K=X$ they are $K^{\oslash}(j)=j+1/A$ and $K^{\oslash}(-j)=1/A-j$. In both cases the two parameters differ by $2j$. (Sections 22.0, 22.8)
 
 ### Theorem 10 (Continuous Phase Atom)
 The canonical discrete choice between $\odot$ and $\oslash$ can be absorbed into a continuous phase $\alpha$ and a signed modulation parameter $B$. The atom
