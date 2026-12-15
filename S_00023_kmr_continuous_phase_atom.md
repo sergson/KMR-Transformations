@@ -10,154 +10,387 @@ License: CC BY-SA 4.0 (see LICENSE-CC.md)
 License: CC BY-SA 4.0 (see LICENSE-CC.md)
 -->
 ```
-
-# 23. Deconstruction of unity and gauge-balanced dualities of KMR operators (The Continuous Phase Atom)
+# 23. Deconstruction of Unity and Gauge-Balanced Dualities of KMR Operators (The Continuous Phase Atom)
 **Author**: Sergei Terikhov  
-**Date**: 20.10.2026
+**Date**: 20.10.2026-15.12.2026
 
 ## Abstract
-In the canonical KMR model (S_00020–S_00022), there is a choice between direct ($\odot$) and inverse ($\oslash$) operators, which is discrete and determined by a fixed value of $\pm 1$ in the denominator. In this work, this "unity" element is reinterpreted. A continuous trigonometric equivalent is derived by invoking an orthogonality condition ($\beta = \alpha + \pi/2$), which transforms the discrete sign into a smooth phase rotation of the form $1 - \cos(2\alpha)$. Furthermore, a scaling factor $D$ is introduced, acting as a "balancing element": it functions similarly to modulating the term that occupies the position of unity—linearly amplifying the input amplitude ($A \cdot D$) while simultaneously attenuating the modulation step ($B/D$) in inverse proportion. Crucially, their product, $A \cdot B$, remains constant, allowing for dynamic control of the atom's state. The resulting **"Continuous Phase Atom"** enables a smooth transition between elliptic, parabolic, and hyperbolic classes of Möbius transformations—achieved simply by varying the phase $\alpha$—thereby eliminating the need for conditional branching in numerical implementations.
+
+In the canonical KMR model (S_00020–S_00022), the choice between the direct ($\odot$) and inverse ($\oslash$) operators is discrete and determined by a fixed value of $\pm 1$ in the denominator. In this work, the unity element is reinterpreted as an adjustable unit $E$. The identity used is
+
+$$
+A/(E \pm AB) = (A/E)/(1 \pm (A/E)B).
+$$
+
+The parameter $E$ occupies the position of unity in the denominator and belongs to the atom instance $A$, not to the chain depth $B$. The scaling property
+
+$$
+\lambda \cdot (A \odot K) = (\lambda A) \odot (K/\lambda)
+$$
+
+expresses a different algebraic symmetry and does not replace the adjustable unit. Decomposition of unity replaces $E$ by
+
+$$
+U(\alpha) = 1 - \cos(2\alpha).
+$$
+
+This yields the continuous phase atom
+
+$$
+F(A,B,\alpha) = \frac{A}{U(\alpha) + AB},
+$$
+
+where the sign of $B$ determines direct or inverse behavior. When an independent adjustable unit $E$ and the decomposition via $U(\alpha)$ are retained, the combined form is
+
+$$
+F(A,B,E,\alpha) = \frac{A/E}{U(\alpha) + (A/E)B}.
+$$
+
+The role of the discrete operator $\pm$ is split between $U(\alpha)$ and $B$. The canonical atom in continuous form is obtained at $U = 1$, that is, at $\alpha = \pi/4$, not at an arbitrary $\alpha$. For real parameters, the matrix in $B$ has a negative determinant and gives two real fixed points; the matrix in $A$ gives the parabolic class at $EU = 1$ and the hyperbolic class at $EU \neq 1$, $U > 0$, $E > 0$. The elliptic class requires complex continuation (S_00022).
+
 ---
 
-## 23.1. The Genesis: Replacing the Unit
+## 23.1. Replacing Unity by the Adjustable Unit $E$
 
-The foundational KMR atom is defined by two distinct operations:
+The basic KMR atom is defined by
 
 $$
 A \odot B = \frac{A}{1 + AB}, \qquad A \oslash B = \frac{A}{1 - AB}.
 $$
 
-Here, the unit ($1$) acts as a passive functional element. The choice between the direct (compression) and inverse (expansion) modes is made through the discrete selection of an operator.
-
-Analyzing the meaning of this element, we posit the existence of a state of atomic destruction, in which the rigid element varies according to a metric scalar $\(D\)$:
+Let
 
 $$
-F(A, B, D) = \frac{A}{D \pm AB}.
+A \odot_{\pm} K = \frac{A}{1 \pm AK}.
 $$
 
-At first glance, $\(D\)$ is simply an arbitrary coefficient. However, let us perform an identity transformation by multiplying both the numerator and the denominator by $\(D\)$:
+Replace unity $1$ by the adjustable unit $E$:
 
 $$
-F(A, B, D) = \frac{D \cdot A}{1 \pm A \cdot \left(\frac{B}{D}\right)}.
+F(A,B,E) = \frac{A}{E \pm AB}.
 $$
 
-Look closely at this result. We started by replacing the unit with $\(D\)$, but **a rigid unit has reappeared** in the denominator. 
-
-What is this? This transformation reveals a **Balancing Co-Scaling** mechanism. The parameter $\(D\)$ operates as a lever:
-- The input amplitude $\(A\)$ is scaled proportionally: $\(A \to (D \cdot A)\)$.
-- The modulation parameter $\(B\)$ is scaled inversely: $\(B \to (B/D)\)$.
-- Their internal product remains invariant: $\((D \cdot A) \cdot (B/D) = AB\)$.
-
-We are left with a rigid $\(1\)$ in the denominator and a free parameter $\(D\)$ in the numerator. This creates a fundamental bifurcation in how we understand the atom. The structure is symmetric, offering two distinct but equivalent paths.
-
-## 23.2. The Bifurcation: Two Symmetrical Paths
-
-The reappearance of $\(1\)$ means that $\(D\)$ and $\(1\)$ are deeply connected. We can proceed along two symmetrical paths:
-
-### Path A: Geometric Revelation (Trigonometry)
-If we interpret the rigid $\(1\)$ as a collapsed trigonometric metric, we can deconstruct it using an orthogonal phase invariant (where the phase shift is $\(\beta = \alpha + \pi/2\))$:
+Then
 
 $$
-D = \sin^2(\alpha) + \cos^2(\alpha + \pi/2) = 2\sin^2(\alpha) = 1 - \cos(2\alpha).
+\frac{A}{E \pm AB}=
+\frac{A/E}{1 \pm (A/E)B}=
+(A/E) \odot_{\pm} B.
 $$
 
-This path absorbs the discrete sign $\(\pm\)$ into a continuous rotation of the angle $\(\alpha\)$. It moves us along a single smooth Riemann surface.
-
-### Path B: Dynamic Modulation (Co-Scaling)
-If we treat $\(D\)$ as an independent, dynamic function $\(D(t)\)$ or $\(D(\alpha, \beta)\)$, it acts as a **balancing regulator**. 
-In classical 2D cross-chains (S_00021), the Abel structure forces monotonic behavior: one coordinate grows while the other decays. But Path B introduces a dynamic lever:
-- When the system approaches a singularity (the product $\(AB\)$ grows dangerously), the balance function $\(D\)$ can increase.
-- This instantly dampens the effective modulation step $\(B/D\)$.
-- Simultaneously, it transfers energy to the numerator $\(D \cdot A\)$, shifting the computation to a higher scale without breaking the chain.
-
-Path B allows the space to "breathe," cyclically exchanging roles between $\(A\)$ and $\(B\)$, thus destroying the rigid Abelian monotonicity.
-
-### 23.3. The Unified Continuous Phase Atom
-
-Both paths are symmetrical and mathematically consistent. They converge when we recognize that the deconstructed unit itself is the phase wave. By substituting $\(D = 1 - \cos(2\alpha)\)$ into our transformed atom, and by keeping a strictly positive sign in the denominator, we arrive at the **Continuous Phase Atom**:
+The parameter $E$ is the adjustable unit occupying the position of unity in the denominator. At $E = 1$, the canonical atom is recovered. The scaling property
 
 $$
-F(A, B, D, \alpha) = \frac{A \cdot D}{(1 - \cos 2\alpha) + A \cdot \left(\frac{B}{D}\right)}.
+\lambda \cdot (A \odot K) = (\lambda A) \odot (K/\lambda)
 $$
 
-**The New Role of B (Operator Type).**
-Notice that the rigid $\(\pm\)$ operator is completely gone from the formula. In the canonical KMR model, the choice between direct $(\(\odot\))$ and inverse $(\(\oslash\))$ required an external switch. Here, this choice is naturally absorbed by the **sign of the modulation parameter $\(B\)$**:
-- If $\(B > 0\)$, the term $\(A(B/D)\)$ is positive, yielding the direct-like (compression) behavior.
-- If $\(B < 0\)$, the term $\(A(B/D)\)$ is negative, yielding the inverse-like (expansion) behavior.
+concerns the redistribution of arguments under rewriting and is not identified with $E$.
 
-Thus, $\(B\)$ is no longer just a magnitude of modulation; it is a **signed parameter that defines the operator's duality class**.
-The general form of the atom treats the geometric phase $\(\alpha\)$ and the gauge scalar $\(D\)$ as **independent** parameters: $\(\alpha\)$ controls the geometry (the trace of the Möbius matrix), while $\(D\)$ controls the computational scale (co-scaling lever).
+---
 
-**Behavior at Critical Points:**
-1. **At $\(\alpha = \pi/2\)$:** $\(1 - \cos(\pi) = 2\)$. The denominator becomes $\(2 + A(B/D)\)$. We recover a scaled canonical KMR atom, where the sign of $\(B\)$ dictates direct vs. inverse.
-2. **At $\(\alpha = 0\)$:** $\(1 - \cos(0) = 0\)$. The constant metric annihilates, and the input impulse $\(A\)$ cancels out:
+## 23.2. Decomposition of Unity
+
+Decomposition of unity sets
 
 $$
-F(A, B, D, 0) = \frac{A \cdot D}{A \cdot (B/D)} = \frac{D^2}{B}.
+E = U(\alpha)
+= \sin^2(\alpha) + \cos^2(\alpha + \pi/2)
+= 1 - \cos(2\alpha).
 $$
 
-The system undergoes a phase transition into a "pure division" mode. The parameter $\(D\)$ acts as the stabilizing lever preventing the computation from "exploding."
-
-(Note: If one chooses Path A — the strict geometric link $\(D = 1 - \cos(2\alpha)\)$ — then as $\(\alpha \to 0\)$, $\(D \to 0\)$, and the limit of the atom becomes a resolvable $\(0/0\)$ singularity, representing a smooth phase transition rather than a hard boundary).
-
-### 23.4. Dynamic Sign Calibration and Möbius Matrices
-
-The geometric implication becomes clear when we translate the continuous phase atom into its Möbius matrix representation. Because the atom now possesses **two degrees of freedom** (the geometric phase $\(\alpha\$) and the gauge scalar $\(D\$)), its matrix representation bifurcates depending on which variable we choose as the dynamic state.
-
-**Matrix for the Modulation Parameter (Varying $\(B\$))**
-If we treat the modulation parameter $\(B\$) as the dynamic variable (with $\(A, D, \alpha\$) fixed), the transformation $\(B \mapsto F(A, B, D, \alpha$)\) takes the standard fractional-linear form. The corresponding Möbius matrix is:
+Substitution gives
 
 $$
-M_B = \begin{pmatrix} 0 & A \cdot D \\\\ A/D & 1 - \cos(2\alpha) \end{pmatrix}.
+F(A,B,\alpha) = \frac{A}{U(\alpha) \pm AB}.
 $$
 
-The trace of this matrix is remarkably simple:
+The sign $\pm$ is absorbed by the sign of $B$ when the denominator is written with a plus sign:
 
 $$
-\tau_B = 1 - \cos(2\alpha).
+F(A,B,\alpha) = \frac{A}{U(\alpha) + AB}.
 $$
 
-Here, the gauge scalar $\(D\$) scales out completely. The conjugacy class of the *modulation step* is determined solely by the phase $\(\alpha\)$:
-- **Parabolic Class $(|\tau_B| = 2\)$:** $\alpha = \pi/2$. The classical monotonic KMR flow.
-- **Elliptic Class $(|\tau_B| < 2\)$:** $0 < \alpha < \pi/2$. Oscillatory modulation (return trajectories).
-- **Hyperbolic Class $(|\tau_B| > 2\)$:** Not reachable with real $\(\alpha\)$ unless the phase is complexified.
+For $B > 0$, direct behavior is obtained; for $B < 0$, inverse behavior is obtained. The discrete operator switch is not required.
 
-**Matrix for the State Variable (Varying $\(A\$))**
-Alternatively, if we treat the input amplitude $\(A\$) as the dynamic state (as is standard in canonical KMR), the transformation $\(A \mapsto F(A, B, D, \alpha$)\) yields a different matrix:
+If $E$ is regarded as an independent function $E(t)$ or $E(\alpha,\beta)$, changing $E$ is equivalent to controlling the adjustable unit through other arguments of the atom in the form
 
 $$
-M_A = \begin{pmatrix} D & 0 \\\\ B/D & 1 - \cos(2\alpha) \end{pmatrix}.
+F(A,B,E) = \frac{A/E}{1 \pm (A/E)B}.
 $$
 
-Here, the trace depends on *both* degrees of freedom:
+---
+
+## 23.3. The Continuous Phase Atom
+
+For $E = U(\alpha) = 1 - \cos(2\alpha)$ and a positive sign in the denominator,
 
 $$
-\tau_A = D + 1 - \cos(2\alpha).
+F(A,B,\alpha)=
+\frac{A}{(1 - \cos 2\alpha) + AB}=
+\frac{A/U(\alpha)}{1 + (A/U(\alpha))B}.
 $$
 
-This reveals the role of the balancing scalar $\(D\$). By tuning $\(D\$), we can shift the trace of the state transformation:
-- When $\(D \to 0\)$, $\tau_A = 1 - \cos(2\alpha)$, reducing to the pure phase behavior.
-- When $\(D\)$ is large, $\(\tau_A \gg 2\)$, pushing the state dynamics into the hyperbolic regime (exponential growth/decay), even if the modulation step $\(B\)$ remains elliptic.
-- When $\(D\)$ varies dynamically, the state matrix smoothly changes its conjugacy class, allowing the system to "breathe" and avoid singularities.
+When an independent adjustable unit $E$ and the decomposition via $U(\alpha)$ are retained,
 
-**Conclusion on the Bifurcation.**
-The rigid unit "1" of the canonical KMR atom has been fully deconstructed into two independent parameters: the phase $\(\alpha\)$ (which governs the trace of the modulation matrix $\(M_B\))$ and the gauge $\(D\)$ (which governs the trace of the state matrix $\(M_A\))$. The discrete $\(\pm\)$ operator is gone. We are no longer jumping between two different half-planes; we are moving along a single smooth Riemann surface parameterized by $\((\alpha, D)\)$.
+$$
+F(A,B,E,\alpha)=
+\frac{A/E}{(1 - \cos 2\alpha) + (A/E)B}.
+$$
+
+Equivalently,
+
+$$
+F(A,B,E,\alpha)=
+\frac{A}{E(1 - \cos 2\alpha) + AB}.
+$$
+
+The role of the discrete operator $\pm$ is split between $U(\alpha)$ and $B$: $U(\alpha)$ determines the geometric part of the denominator, and $B$ determines the sign of the interaction.
+
+**Interpretation of $A$, $B$, and $E$.** In the atom $F(A,B,E,\alpha)$, the parameter $A$ is the initial state of the atom, and $B$ is the chain depth, that is, the number of compositions of the initial state $A$. The notation $(A/E)B$ in the denominator emphasizes that the adjustable unit $E$ belongs to the atom instance (to $A$), not to the number of its compositions (to $B$). Therefore $E$ determines the curvature of the atom itself depending on the characteristics of the space, whereas $B$ implements iterations, for example in time $t$.
+
+**Canonical atom.** In continuous form, the canonical atom
+
+$$
+\frac{A}{1 + AB}
+$$
+
+is obtained at $U = 1$, that is, at $\alpha = \pi/4$. For arbitrary $\alpha$, the result is a generalized atom with deformed unity $U(\alpha)$.
+
+**Critical values:**
+
+1. At $\alpha = \pi/2$:
+
+$$
+U = 1 - \cos\pi = 2.
+$$
+
+$$
+F(A,B,E,\pi/2)=
+\frac{A/E}{2 + (A/E)B}=
+\frac{A}{2E + AB}.
+$$
+
+At $E = 1$:
+
+$$
+F = \frac{A}{2 + AB}.
+$$
+
+2. At $\alpha = 0$:
+
+$$
+U = 1 - \cos 0 = 0.
+$$
+
+$$
+F(A,B,E,0)=
+\frac{A/E}{(A/E)B}=
+\frac{1}{B}.
+$$
+
+The expression passes to the pure division mode.
+
+---
+
+## 23.4. Möbius Matrices and Classification
+
+For
+
+$$
+F(A,B,E,\alpha)=
+\frac{A/E}{U(\alpha) + (A/E)B},
+\qquad
+U(\alpha) = 1 - \cos(2\alpha),
+$$
+
+consider variation in $B$ with $A$, $E$, and $U$ fixed:
+
+$$
+F(B) = \frac{A/E}{U + (A/E)B}.
+$$
+
+The matrix is
+
+$$
+M_B =
+\begin{pmatrix}
+0 & A/E \\
+A/E & U
+\end{pmatrix}.
+$$
+
+The trace is
+
+$$
+\tau_B = U.
+$$
+
+The determinant is
+
+$$
+\Delta_B = -(A/E)^2.
+$$
+
+For $A \neq 0$ and $E \neq 0$, $\Delta_B < 0$, so the transformation is orientation-reversing. The discriminant is
+
+$$
+\tau_B^2 - 4\Delta_B=
+U^2 + 4(A/E)^2 > 0.
+$$
+
+Therefore there are two real fixed points. By the discriminant convention this is the hyperbolic case; in the standard $PSL(2,\mathbb{R})$ classification, the hyperbolic class usually requires $\Delta > 0$ and $\tau^2 > 4\Delta$. Thus the correct statement is: two real fixed points, $\Delta < 0$, orientation-reversing transformation. At $A = 0$, the matrix $M_B$ is degenerate, and the statement “for all $U$” does not apply.
+
+Now consider variation in $A$ with $B$, $E$, and $U$ fixed:
+
+$$
+F(A)=
+\frac{A/E}{U + (A/E)B}=
+\frac{A}{EU + AB}.
+$$
+
+The matrix is
+
+$$
+M_A =
+\begin{pmatrix}
+1 & 0 \\
+B & EU
+\end{pmatrix}.
+$$
+
+The trace is
+
+$$
+\tau_A = 1 + EU.
+$$
+
+The determinant is
+
+$$
+\Delta_A = EU.
+$$
+
+The discriminant is
+
+$$
+\tau_A^2 - 4\Delta_A = (1 - EU)^2.
+$$
+
+Classification for real parameters:
+
+- $U > 0$, $E > 0$: at $EU = 1$, the parabolic class; at $EU \neq 1$, the hyperbolic class.
+- $U > 0$, $E < 0$: $\Delta_A = EU < 0$, an orientation-reversing transformation with two real fixed points; this is not the standard hyperbolic class of $PSL(2,\mathbb{R})$.
+- $U = 0$: $\Delta_A = 0$, the transformation is degenerate.
+- $E = 0$ is not admissible in the form containing $A/E$.
+
+The elliptic class does not arise for real $\alpha$ and $E$: for $M_A$ the discriminant is $(1 - EU)^2 \ge 0$, and for $M_B$ it is positive. The elliptic class is reached by complex continuation (S_00022).
+
+For a Möbius matrix
+
+$$
+M = \begin{pmatrix} a & b \\ 
+c & d 
+\end{pmatrix},
+$$
+
+the trace is $\tau = a + d$. Together with the determinant $\Delta = ad - bc$, it determines the conjugacy class; for real matrices, the type is determined by the sign of $\Delta$ and the sign of the discriminant $\tau^2 - 4\Delta$.
+
+Example at $E = 1$:
+
+- $U = 1$ ($\alpha = \pi/4$):
+
+$$
+M_A = \begin{pmatrix} 1 & 0 \\
+B & 1 
+\end{pmatrix},
+\qquad
+\tau = 2,\quad
+\Delta = 1,\quad
+\tau^2 - 4\Delta = 0.
+$$
+
+This is the parabolic class; it is the canonical atom.
+
+- $U = 2$ ($\alpha = \pi/2$):
+
+$$
+M_A = \begin{pmatrix} 1 & 0 \\
+B & 2 
+\end{pmatrix},
+\qquad
+\tau = 3,\quad
+\Delta = 2,\quad
+\tau^2 - 4\Delta = 1.
+$$
+
+This is the hyperbolic class.
+
+- $U = 0$ ($\alpha = 0$):
+
+$$
+M_A = \begin{pmatrix} 1 & 0 \\
+B & 0 
+\end{pmatrix},
+\qquad
+\Delta = 0.
+$$
+
+This is the degenerate case.
 
 ---
 
 ## 23.5. Conclusion
 
-We have deconstructed the KMR atom along two symmetric paths. The rigid unit $1$ is replaced by a dynamic phase wave $\(1 - \cos(2\alpha)\)$ (Path A) and a balancing scalar $\(D\)$ (Path B) that controls the computational lever. This "clean" atom removes the need for conditional operators in numerical implementations. The flow simply evolves according to the phase \(\alpha\). This closes the structure of the atom and opens the door to creating 2D cross-chains where the angles $\(\alpha_1, \alpha_2\)$ themselves generate auto-oscillations instead of monotonic escapes to infinity.
+Unity of the canonical KMR atom has been replaced by the adjustable unit $E$:
+
+$$
+\frac{A}{E \pm AB}=
+\frac{A/E}{1 \pm (A/E)B}.
+$$
+
+The parameter $E$ occupies the position of unity in the denominator and belongs to the atom instance $A$, not to the chain depth $B$. The scaling property
+
+$$
+\lambda \cdot (A \odot K) = (\lambda A) \odot (K/\lambda)
+$$
+
+expresses a separate algebraic symmetry.
+
+Decomposition of unity replaces $E$ by
+
+$$
+U(\alpha) = 1 - \cos(2\alpha).
+$$
+
+The continuous phase atom is
+
+$$
+F(A,B,\alpha) = \frac{A}{U(\alpha) + AB}.
+$$
+
+When an independent $E$ and the decomposition are retained,
+
+$$
+F(A,B,E,\alpha)=
+\frac{A/E}{U(\alpha) + (A/E)B}.
+$$
+
+The role of the discrete operator $\pm$ is split between $U(\alpha)$ and $B$. The canonical atom in continuous form is obtained at $U = 1$, that is, at $\alpha = \pi/4$. For real parameters, the matrix in $B$ gives two real fixed points and an orientation-reversing transformation for $A \neq 0$, $E \neq 0$; the matrix in $A$ gives the parabolic class at $EU = 1$ and the hyperbolic class at $EU \neq 1$, $U > 0$, $E > 0$. For $E < 0$, $U > 0$, the transformation is orientation-reversing; at $U = 0$, it is degenerate. The elliptic class is reached by complex continuation.
 
 ---
 
-## 23.6. Appendix: Summary
+## 23.6. Summary
 
 | Object | Formula |
 | :--- | :--- |
-| Perturbed atom | $F(A,B,D) = \frac{A}{D \pm AB}$ |
-| Co-scaling transformation | $F = \frac{D \cdot A}{1 \pm A(B/D)}$ |
-| Orthogonal invariant (Path A) | $D = 1 - \cos(2\alpha)$ |
-| Continuous phase atom | $F(A, B, D, \alpha) = \dfrac{A \cdot D}{(1 - \cos 2\alpha) + A(B/D)}$ |
-| Phase transition $\alpha=0$ | $F = D^2 / B$ |
-| Möbius trace | $\tau = 1 - \cos(2\alpha)$ |
+| Atom with adjustable unit | $F(A,B,E) = \dfrac{A}{E \pm AB}$ |
+| Identity | $F(A,B,E) = \dfrac{A/E}{1 \pm (A/E)B}$ |
+| Decomposition of unity | $U(\alpha) = 1 - \cos(2\alpha)$ |
+| Continuous phase atom | $F(A,B,\alpha) = \dfrac{A}{(1 - \cos 2\alpha) + AB}$ |
+| Combined form | $F(A,B,E,\alpha) = \dfrac{A/E}{(1 - \cos 2\alpha) + (A/E)B} = \dfrac{A}{E(1 - \cos 2\alpha) + AB}$ |
+| Sign of $B$ | $B > 0$: direct behavior; $B < 0$: inverse behavior |
+| Canonical atom in continuous form | $U = 1$, $\alpha = \pi/4$, $F = \dfrac{A}{1 + AB}$ at $E = 1$ |
+| Critical point $\alpha = 0$ | $F = \dfrac{1}{B}$ |
+| Matrix in $B$ | $M_B = \begin{pmatrix} 0 & A/E \\ A/E & U \end{pmatrix}$, $\tau_B = U$, $\Delta_B = -(A/E)^2$ |
+| Matrix in $A$ | $M_A = \begin{pmatrix} 1 & 0 \\ B & EU \end{pmatrix}$, $\tau_A = 1 + EU$, $\Delta_A = EU$ |
+| Classification for real parameters | $M_B$, $A \neq 0$, $E \neq 0$: $\Delta_B < 0$, two real fixed points, orientation-reversing; $A = 0$: degenerate. $M_A$: $U > 0$, $E > 0$: parabolic at $EU = 1$, hyperbolic at $EU \neq 1$; $U > 0$, $E < 0$: orientation-reversing with two real fixed points; $U = 0$: degenerate; $E = 0$ not admissible in the form with $A/E$ |
