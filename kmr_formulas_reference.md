@@ -89,6 +89,28 @@ This document provides a comprehensive reference of all properties and formulas 
 | $A_k = \frac{1}{X ⊘ A_n ⊘ \dots ⊘ A_{k+1}} - \frac{1}{A_1 ⊙ \dots ⊙ A_{k-1}}$ | Extract intermediate element ($1 < k < n$) | 11.3.4 |
 | $A_n = X^{-1} - Z^{-1}, Z = A_1 ⊙ ... ⊙ A_{n-1}$ | Extracting the Last Element | 11.3.1 |
 
+### 5b. Extraction via Imaginary Atom (S_00028)
+| Formula | Property Description | Section Reference |
+|---------|---------------------|-------------------|
+| $z\in\{j,-j\},\quad z^2=-1,\quad 1/z=-z$ | Imaginary atom (unit-modulus tunneling probe) | 28.1 |
+| $Y\odot\left(-(Y\odot z)^{-1}\right)=z$ | Imaginary-atom identity (direct) | 28.1 (28.1) |
+| $Y\oslash\left((Y\oslash z)^{-1}\right)=-z$ | Imaginary-atom identity (inverse) | 28.1 (28.2) |
+| $F\odot\left(-\bigl((A\odot X)\odot z\bigr)^{-1}\right)=C+z$ | Direct extraction equation; $C$ is the gauge defect | 28.4.1 (28.3) |
+| $X=\dfrac1F-\dfrac1{C+z}-\dfrac1A-z$ | Direct extraction solution | 28.4.1 (28.4) |
+| $X=b-\dfrac1{C+z}-z$ (for $F=A\odot b$) | Direct extraction, simplified | 28.4.1 (28.5) |
+| $F\oslash\left(\bigl((A\oslash X)\oslash z\bigr)^{-1}\right)=C-z$ | Inverse extraction equation | 28.4.2 (28.6) |
+| $X=\dfrac1A-\dfrac1F+\dfrac1{C-z}-z$ | Inverse extraction solution | 28.4.2 (28.7) |
+| $X=b+\dfrac1{C-z}-z$ (for $F=A\oslash b$) | Inverse extraction, simplified | 28.4.2 (28.8) |
+| $C=0\Rightarrow X=b$ | Zero-defect exact recovery | 28.4 |
+| $\dfrac{1}{C+z}=(-z)\odot C,\quad \dfrac{1}{C-z}=z\odot C$ | Reciprocal terms as direct atoms | 28.6 |
+| $z+\dfrac{1}{C+z}=C\odot(-z),\quad \dfrac{1}{C-z}-z=C\odot z$ | Collapsed sums of reciprocal terms | 28.6 |
+| $X=-\left(\left(\left(G\oslash \mathcal E_A(F)\right)\odot\left(C\odot(-z)\right)\right)\oslash G^{-1}\right)^{-1}$ | Direct extraction in KMR form | 28.6 (28.9) |
+| $X=-\left(\left(\left(G\oslash (C\odot z)\right)\odot \mathcal E_A(F)\right)\oslash G^{-1}\right)^{-1}$ | Inverse extraction in KMR form | 28.6 (28.11) |
+| $C_z^+(E)=\dfrac{A}{E-1-zA}-z,\quad \widehat E_+(z)=1+zA+\dfrac{A}{C+z}$ | Gauge defect and estimate of $E$ (direct-like atom) | 28.7.1 (28.13)–(28.14) |
+| $C_z^-(E)=\dfrac{A}{E-1+zA}+z,\quad \widehat E_-(z)=1-zA+\dfrac{A}{C-z}$ | Gauge defect and estimate of $E$ (inverse-like atom) | 28.7.2 (28.15)–(28.16) |
+| $C=0\Leftrightarrow E=1$ | Canonical limit: zero defect at $E=1$ | 28.7 |
+| Domains: $E\neq0$, $E\pm Ab\neq0$; $F\neq0$; $C\pm z\neq0$; $E-1\mp zA\neq0$ | Admissibility conditions | 28.1, 28.4, 28.7 |
+
 ### 6. Arithmetic via KMR
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
