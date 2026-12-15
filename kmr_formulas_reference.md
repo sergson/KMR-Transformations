@@ -124,7 +124,7 @@ This document provides a comprehensive reference of all properties and formulas 
 | $A ⊙ (K \cdot C) = A ⊙ K ⊙ (K \cdot (C-1))$ | Recursive form | 14.3 |
 | $A ⊙ (K \cdot C) = \underbrace{((A ⊙ K) ⊙ K) \dots ⊙ K}_{C \text{ times}}$ | Iteration decomposition | 14.5 |
 
-### 9. Iterators and Flows (Chain Paradigm)
+### 9a. Iterators and Flows (Chain Paradigm)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $\alpha(f(x)) = \alpha(x) + 1$ | Abel functional equation | 20.1 |
@@ -137,36 +137,65 @@ This document provides a comprehensive reference of all properties and formulas 
 
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
-| $F(A, B, D) = \dfrac{A}{D \pm AB}$ | Perturbed atom with gauge scalar $D$ | 23.1 |
-| $F(A, B, D) = \dfrac{D \cdot A}{1 \pm A(B/D)}$ | Co-scaling identity (balancing lever) | 23.1 |
-| $D = \sin^2(\alpha) + \cos^2(\alpha + \pi/2) = 1 - \cos(2\alpha)$ | Orthogonal invariant (Path A) | 23.2 |
-| $F(A, B, D, \alpha) = \dfrac{A \cdot D}{(1 - \cos 2\alpha) + A(B/D)}$ | Continuous phase atom (monolithic denominator) | 23.3 |
-| $B > 0 \Rightarrow \odot\text{-like}, \quad B < 0 \Rightarrow \oslash\text{-like}$ | Sign of $B$ as continuous operator switch | 23.3 |
-| $F(A, B, D, 0) = D^2 / B$ | Phase transition at $\alpha = 0$ (pure division) | 23.3 |
-| $\tau_B = 1 - \cos(2\alpha)$ | Trace of \(M_B\) (controls conjugacy class of the modulation step) | 23.4 |
-| $\tau_A = D + 1 - \cos(2\alpha)$ | Trace of \(M_A\) (controls conjugacy class of the state dynamics) | 23.4 |
+| $F(A,B,E)=\dfrac{A}{E\pm AB}=\dfrac{A/E}{1\pm (A/E)B}$ | Atom with adjustable unit $E$; $E$ occupies the unity position in the denominator | 23.1 |
+| $\lambda\cdot(A\odot K)=(\lambda A)\odot(K/\lambda)$ | Scaling property; separate algebraic symmetry, not identified with $E$ | 23.1 |
+| $U(\alpha)=\sin^2(\alpha)+\cos^2(\alpha+\pi/2)=1-\cos(2\alpha)$ | Decomposition of unity | 23.2 |
+| $F(A,B,\alpha)=\dfrac{A}{U(\alpha)+AB}=\dfrac{A/U(\alpha)}{1+(A/U(\alpha))B}$ | Continuous phase atom | 23.3 |
+| $F(A,B,E,\alpha)=\dfrac{A/E}{U(\alpha)+(A/E)B}=\dfrac{A}{E U(\alpha)+AB}$ | Combined form; domain $E\neq0$, $E U(\alpha)+AB\neq0$ | 23.3 |
+| $B>0\Rightarrow\odot\text{-like},\quad B<0\Rightarrow\oslash\text{-like}$ | Sign of $B$ as operator-duality switch | 23.3 |
+| $U=0$: $F=1/B$ for $A\neq0$, $B\neq0$; $A=0$ undefined | Degenerate case at $\alpha=0$ | 23.3 |
+| $U=1$ ($\alpha=\pi/4$): $F=\dfrac{A}{E+AB}$; at $E=1$: $\dfrac{A}{1+AB}$ | Canonical atom as continuous waypoint | 23.3 |
+| $U=0$ degenerate; $EU=1$ parabolic ($B=0$ identity); $EU>0$, $EU\neq1$ hyperbolic; $EU<0$ orientation-reversing; $E=0$ inadmissible | Classification for real parameters | 23.4 |
+| Elliptic class requires $\Delta>0$ and $\tau^2-4\Delta<0$; not attained for real parameters; complex continuation | Real-parameter limitation | 23.4 |
 
 $$
-M_B = \begin{pmatrix} 0 & A \cdot D \\\\ A/D & 1 - \cos(2\alpha) \end{pmatrix} | Möbius matrix acting on the modulation parameter \(B\) | 23.4
-$$
+M_B=\begin{pmatrix}0 & A/E \\
+A/E & U(\alpha)
+\end{pmatrix}
+$$ 
+
+$\tau_B=U(\alpha)$, $\Delta_B=-(A/E)^2$ 
+Möbius matrix in $B$; for $A,E\neq0$: $\Delta_B<0$, two real fixed points, orientation-reversing; $A=0$ degenerate, section 23.4.
 
 $$
-M_A = \begin{pmatrix} D & 0 \\\\ B/D & 1 - \cos(2\alpha) \end{pmatrix} | Möbius matrix acting on the state variable \(A\) | 23.4
+M_A=\begin{pmatrix}1 & 0 \\
+B & E U(\alpha)
+\end{pmatrix}
 $$
+
+$\tau_A=1+E U(\alpha)$, $\Delta_A=E U(\alpha)$
+Möbius matrix in $A$; discriminant $(1-EU(\alpha))^2$, section 23.4
 
 ### 9c. Curvature Atom (S_00024)
 
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
-| $\cos_k^2(\alpha) + k\sin_k^2(\alpha) = 1$ | Generalized Pythagorean identity | 24.3 |
-| $\cos_k(2\alpha) = \cos_k^2(\alpha) - k\sin_k^2(\alpha)$ | Generalized double-angle formula | 24.3 |
-| $1 - \cos_k(2\alpha) = 2k\sin_k^2(\alpha)$ | Deformed unit (curvature wave) | 24.3 |
-| $F_k(A, B, D, \alpha) = \dfrac{A \cdot D}{\bigl(1 - \cos_k(2\alpha)\bigr) + A(B/D)}$ | Curvature atom (canonical form) | 24.4 |
-| $k = 1 \Rightarrow$ Elliptic class ($\tau \in [0,2]$) | Sphere geometry | 24.5 |
-| $k = 0 \Rightarrow$ Parabolic class (unit $\to 0$) | Flat plane geometry | 24.5 |
-| $k < 0 \Rightarrow$ Hyperbolic class ($\tau < -2$) | Saddle geometry | 24.5 |
-| $\alpha = \frac{\pi}{4\sqrt{k}}$ (for $k>0$) | Forced classical waypoint: $F_k = \frac{A \cdot D}{1 + A(B/D)}$ | 24.6 |
-| $1 \to 1 - \cos_{k_1}(2\alpha_1) \to 1 - \cos_{k_2}(2\alpha_2) - \cos_{k_1}(2\alpha_1) \to \cdots$ | Recursive unfolding (fractal hierarchy) | 24.7 |
+| $\cos_k^2(\alpha)+k\sin_k^2(\alpha)=1$ | Generalized Pythagorean identity | 24.3 |
+| $\cos_k(2\alpha)=\cos_k^2(\alpha)-k\sin_k^2(\alpha)$ | Generalized double-angle formula | 24.3 |
+| $U_k(\alpha)=1-\cos_k(2\alpha)=2k\sin_k^2(\alpha)$ | Deformed unity | 24.3 |
+| $k>0$: $U_k\in[0,2]$, zeros $\alpha=\pi n/\sqrt{k}$; $k=0$: $U_0=0$; $k<0$: $U_k\le0$, zero only $\alpha=0$ | Ranges and zeros of $U_k$ | 24.3 |
+| $F_k(A,B,E,\alpha)=\dfrac{A/E}{U_k(\alpha)+(A/E)B}=\dfrac{A}{E U_k(\alpha)+AB}$ | Curvature atom; domain $E\neq0$, $E U_k(\alpha)+AB\neq0$ | 24.4 |
+| $U_k=0$: $F_k=1/B$ for $A\neq0$, $B\neq0$; $A=0$ undefined | Degenerate case | 24.4 |
+| $U_k=0$ degenerate; $EU_k=1$ parabolic ($B=0$ identity); $EU_k>0$, $EU_k\neq1$ hyperbolic; $EU_k<0$ orientation-reversing; $E=0$ inadmissible | Classification for real parameters | 24.5 |
+| $k>0$, $\alpha=\dfrac{\pi}{4\sqrt{k}}+\dfrac{\pi n}{2\sqrt{k}}$: $U_k=1$, $F_k=\dfrac{A}{E+AB}$; at $E=1$: $\dfrac{A}{1+AB}$ | Classical waypoint | 24.6 |
+| $1\to U_{k_1}(\alpha_1)\to U_{k_2}(\alpha_2;U_{k_1})\to\cdots$ | Recursive unfolding; heuristic scheme, not a verified formula | 24.7 |
+| Elliptic class not attained for real parameters; complex continuation | Real-parameter limitation | 24.5 |
+
+$$
+M_B=\begin{pmatrix}0 & A/E \\
+A/E & U_k(\alpha)
+\end{pmatrix}
+$$
+
+$\tau_B=U_k(\alpha)$, $\Delta_B=-(A/E)^2$ Matrix in $B$; for $A,E\neq0$: $\Delta_B<0$, two real fixed points, orientation-reversing, section 24.5
+
+$$
+M_A=\begin{pmatrix}1 & 0 \\
+B & E U_k(\alpha)
+\end{pmatrix}
+$$
+
+$\tau_A=1+E U_k(\alpha)$, $\Delta_A=E U_k(\alpha)$ Matrix in $A$; discriminant $(1-EU_k(\alpha))^2$, section 24.5
 
 ### 10. Dimensional Modulations (2D and 3D Cross-Chains)
 | Formula | Property Description | Section Reference |
@@ -281,13 +310,19 @@ Real cross-modulation yields:
 Complexification of the chain parameter ($K=jt$) moves the atom into the elliptic class. The complex flow $z(t) = 1/(u+jt)$ preserves a quadratic form of signature $(+,+)$, producing a circle of radius $R=1/(2u)$. Sine and cosine are rational projections of this complex chain. The imaginary unit $j$ is not postulated: it is forced by the flow equation $X'=-X^2$ — for real $X$ one has $X'\le 0$, and a positive derivative $X'=c>0$ requires $X^2=-c<0$, giving $X=\pm j\sqrt{c}$. At $c=1$ the equation $X^2=-1$ has exactly two roots $X=\pm j$, which yield exactly two distinct inverse parameters for each fixed equation: for $A\odot K=X$ they are $K^{\odot}(j)=-j-1/A$ and $K^{\odot}(-j)=j-1/A$; for $A\oslash K=X$ they are $K^{\oslash}(j)=j+1/A$ and $K^{\oslash}(-j)=1/A-j$. In both cases the two parameters differ by $2j$. (Sections 22.0, 22.8)
 
 ### Theorem 10 (Continuous Phase Atom)
-The canonical discrete choice between $\odot$ and $\oslash$ can be absorbed into a continuous phase $\alpha$ and a signed modulation parameter $B$. The atom
+The discrete choice between $\odot$ and $\oslash$ is absorbed by the continuous phase $\alpha$, the decomposition $U(\alpha)=1-\cos(2\alpha)$, and the signed modulation parameter $B$. With the adjustable unit $E$ the atom is
 
 $$
-F(A, B, D, \alpha) = \frac{A \cdot D}{(1 - \cos 2\alpha) + A(B/D)}
+F(A,B,E,\alpha)=\frac{A/E}{U(\alpha)+(A/E)B}=\frac{A}{E U(\alpha)+AB},
 $$
 
-interpolates smoothly between elliptic, parabolic, and hyperbolic Möbius classes as $\alpha$ varies. The sign of $B$ determines the operator duality (compression vs. expansion), while $\alpha$ controls the geometry via the trace $\tau = 1 - \cos(2\alpha)$. (Section 23)
+with domain $E\neq0$, $E U(\alpha)+AB\neq0$. The sign of $B$ determines direct or inverse behavior; $\alpha$ controls the geometry through $U(\alpha)$. For real parameters, $M_A$ has $\tau_A=1+E U(\alpha)$, $\Delta_A=E U(\alpha)$ and discriminant $(1-E U(\alpha))^2$; $M_B$ has $\tau_B=U(\alpha)$, $\Delta_B=-(A/E)^2$. Classification: $U=0$ degenerate ($F=1/B$ for $A,B\neq0$); $E U=1$ parabolic (at $B=0$ identity); $E U>0$, $E U\neq1$ hyperbolic; $E U<0$ orientation-reversing; $E=0$ inadmissible in the form with $A/E$. The elliptic class requires complex continuation. The canonical atom appears at $U=1$ ($\alpha=\pi/4$), $E=1$. (Section 23)
 
 ### Theorem 11 (Curvature Generalization)
-The continuous phase atom of S_00023 can be generalized to spaces of constant curvature \(k\) by deforming the unit \(1 \to 1 - \cos_k(2\alpha)\). The resulting atom naturally produces all three Möbius classes: elliptic (\(k=1\)), parabolic (\(k=0\)), and hyperbolic (\(k<0\)). The unit \(1\) is preserved explicitly in the denominator as a structural anchor, allowing recursive unfolding into a fractal hierarchy of curvatures. The classical KMR form \(A/(1+A(B/D))\) appears as a forced waypoint for any monotonic transition in the elliptic regime. (Section 24)
+The continuous phase atom is generalized to constant curvature $k$ by deforming unity $1\to U_k(\alpha)=1-\cos_k(2\alpha)$, with generalized Pythagorean identity $\cos_k^2(\alpha)+k\sin_k^2(\alpha)=1$. The curvature atom is
+
+$$
+F_k(A,B,E,\alpha)=\frac{A/E}{U_k(\alpha)+(A/E)B}=\frac{A}{E U_k(\alpha)+AB},
+$$
+
+with $E\neq0$, $E U_k(\alpha)+AB\neq0$. The matrices are $M_B=\begin{pmatrix}0 & A/E \\ A/E & U_k\end{pmatrix}$ and $M_A=\begin{pmatrix}1 & 0 \\ B & E U_k\end{pmatrix}$; the classification is the same as in Theorem 10 with $U$ replaced by $U_k$. For real parameters, the elliptic class is not attained and requires complex continuation. For $k>0$, the classical waypoint occurs at $\alpha=\pi/(4\sqrt{k})+\pi n/(2\sqrt{k})$, where $U_k=1$ and $F_k=A/(E+AB)$; at $E=1$ this is $A/(1+AB)$. The ranges are: $k>0$: $U_k\in[0,2]$, zeros $\alpha=\pi n/\sqrt{k}$; $k=0$: $U_0=0$; $k<0$: $U_k\le0$, zero only $\alpha=0$. The recursive unfolding $1\to U_{k_1}(\alpha_1)\to U_{k_2}(\alpha_2;U_{k_1})\to\cdots$ is a heuristic scheme, not a verified formula. (Section 24)

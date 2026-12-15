@@ -13,143 +13,218 @@ License: CC BY-SA 4.0 (see LICENSE-CC.md)
 
 # 24. Curvature Generalization of the Continuous Phase Atom: The Persistent Unity
 **Author**: Sergei Terikhov  
-**Date**: 20.10.2026
+**Date**: 20.10.2026 - 15.12.2026
 
 ## Abstract
 
-The continuous phase atom of S_00023 possesses two degrees of freedom: the real phase $\(\alpha\)$ and the gauge scalar $\(D\)$. 
-We demonstrate that a real phase is structurally confined to the elliptic and parabolic Möbius classes; 
-the hyperbolic class is inaccessible without artificially inflating the gauge parameter or deforming the trigonometric structure itself. 
-We therefore replace the flat trigonometric invariant with the generalized Pythagorean identity 
+The continuous phase atom of S_00023 contains the adjustable unit $E$ and the decomposition of unity via $U(\alpha) = 1 - \cos(2\alpha)$. In this work, the curvature parameter $k$ and the generalized Pythagorean identity
 
 $$
-\(\cos_k^2(\alpha) + k\sin_k^2(\alpha) = 1\)
+\cos_k^2(\alpha) + k\sin_k^2(\alpha) = 1
 $$
 
-, where $\(k \in \mathbb{R}\)$ is the curvature parameter. 
-Crucially, the unit $\(1\)$ is **not eliminated**: it remains explicitly in the denominator as a structural place, now deformed by curvature. 
-The resulting **curvature atom** naturally produces all three Möbius classes: 
-$\(k = 1\)$ (elliptic, oscillations), 
-$\(k = 0\)$ (parabolic, monotonicity), 
-and $\(k < 0\)$ (hyperbolic, exponential growth/decay). 
-The classical atom remains a natural intermediate stage; its integrity is preserved, and it allows for recursive unfolding into a fractal hierarchy of curvatures.
+are introduced. Unity $1$ is not eliminated but deformed: $1 \to 1 - \cos_k(2\alpha)$. This yields the curvature atom
+
+$$
+F_k(A,B,E,\alpha) = \frac{A/E}{(1 - \cos_k(2\alpha)) + (A/E)B},
+$$
+
+defined for $E \neq 0$ and $E \cdot U_k(\alpha) + AB \neq 0$, where $U_k(\alpha) = 1 - \cos_k(2\alpha)$. At $U_k = 0$ — the degenerate case: $F_k = 1/B$ for $A \neq 0$, $B \neq 0$; at $A = 0$ the expression is undefined. For real parameters, the matrix in $B$ at $A \neq 0$, $E \neq 0$ has a negative determinant and gives two real fixed points. The matrix in $A$ for real parameters gives the parabolic class at $E \cdot U_k = 1$, the hyperbolic class at $E \cdot U_k \neq 1$, $E \cdot U_k > 0$, and an orientation-reversing transformation at $E \cdot U_k < 0$. At $k = 0$, $U_0 = 0$, $F_k = 1/B$ (for $A \neq 0$, $B \neq 0$), the matrix $M_A$ is degenerate ($\Delta_A = 0$), while $M_B$ at $A \neq 0$, $E \neq 0$ is non-degenerate ($\Delta_B < 0$) and has two real fixed points $B = \pm 1$. At $k < 0$, $\alpha \neq 0$, $E > 0$, the matrix in $A$ has $\Delta_A < 0$; at $k < 0$, $\alpha \neq 0$, $E < 0$, we have $\Delta_A > 0$. The elliptic class is reached by complex continuation (S_00022).
+
 ---
 
 ## 24.1. The Inevitability of Curvature
 
-In S_00023, the continuous phase atom was derived by deconstructing the rigid unit of the canonical KMR operator:
+In S_00023, the continuous phase atom is written via the adjustable unit $E$ and the decomposition $U(\alpha) = 1 - \cos(2\alpha)$:
 
 $$
-F(A, B, D, \alpha) = \frac{A \cdot D}{(1 - \cos 2\alpha) + A \cdot \left(\frac{B}{D}\right)}.
+F(A,B,E,\alpha) = \frac{A/E}{(1 - \cos(2\alpha)) + (A/E)B}.
 $$
 
-The Möbius matrix acting on the modulation parameter has the trace $\(\tau_B = 1 - \cos(2\alpha)\)$. 
-Since $\(\alpha\)$ is real, $\(\cos(2\alpha) \in [-1, 1]\)$, which strictly limits the trace to the interval $\([0, 2]\)$. 
-Consequently, the phase $\(\alpha\)$ can only interpolate between the **elliptic** class $(\(|\tau| < 2\)$, oscillations) and the **parabolic** boundary $(\(\tau = 2\)$, monotonic Abel flow). 
+For real $\alpha$, the quantity $U(\alpha) = 1 - \cos(2\alpha)$ lies in $[0,2]$. For real $E \neq 0$ and $\alpha$, the matrix in $A$ has determinant $E \cdot U(\alpha)$ and discriminant $(1 - E \cdot U(\alpha))^2$. For a real Möbius matrix, ellipticity requires simultaneously $\Delta > 0$ and $\tau^2 - 4\Delta < 0$. Here $\tau_A^2 - 4\Delta_A = (1 - E \cdot U(\alpha))^2 \ge 0$, so the elliptic class is impossible regardless of the sign of $\Delta_A$. To obtain other classes, one must either change the sign of the determinant (via $E < 0$) or deform the trigonometric structure itself. The natural path is deformation of unity.
 
-To reach the **hyperbolic** class $(\(|\tau| > 2\)$, exponential growth or decay), one must either artificially inflate the gauge scalar $\(D\)$ (which changes the scale of the state matrix $\(M_A\)$ but not the geometry of the phase) or **deform the trigonometric structure itself**. 
-The latter is the natural path forward.
+## 24.2. The Persistent Unity
 
-## 24.2. The Persistent Unit
-
-A naive generalization might replace the flat unit with the curvature-dependent expression $\(2k\sin_k^2(\alpha)\)$. 
-However, this obscures the structural foundation of the atom. 
-We insist on preserving the unit explicitly:
+A naive generalization might replace unity by $2k\sin_k^2(\alpha)$. However, this obscures the structural foundation of the atom. Unity $1$ is preserved explicitly:
 
 $$
-F_k(A, B, D, \alpha) = \frac{A \cdot D}{\bigl(1 - \cos_k(2\alpha)\bigr) + A \cdot \left(\frac{B}{D}\right)}.
+F_k(A,B,E,\alpha) = \frac{A/E}{(1 - \cos_k(2\alpha)) + (A/E)B}.
 $$
 
-The unit $\(1\)$ remains in the denominator for three reasons:
-1. **Structural place:** It can be recursively unfolded in future generalizations.
-2. **Explicit Deformation:** The transition from flat geometry to curved geometry is a deformation of an entity, not its destruction.
-3. **Recoverability:** At $\(k = 1\)$, we recover the exact formulation of S_00023.
+Unity remains in the denominator for three reasons:
 
-## 24.3. Curvature Deformation and $\(k\)$ - Trigonometry
+1. **Structural place:** it can be recursively unfolded in future generalizations.
+2. **Explicit deformation:** the transition from flat geometry to curved geometry is a deformation of an entity, not its destruction.
+3. **Recoverability:** at $k = 1$ the S_00023 form is recovered with the same $E$; at $E = 1$ the canonical special case $A/(1 + AB)$ is obtained at $\alpha = \pi/4$.
 
-We replace the flat Pythagorean identity with its curvature-dependent counterpart:
+## 24.3. Curvature Deformation and $k$-Trigonometry
 
-$$
-\cos_k^2(\alpha) + k \sin_k^2(\alpha) = 1,
-$$
-
-where the generalized sine and cosine functions depend on the curvature parameter $\(k \in \mathbb{R}\)$:
-- $\(k > 0\)$ (Sphere): $\(\sin_k(\alpha) = \frac{\sin(\sqrt{k}\alpha)}{\sqrt{k}}, \quad \cos_k(\alpha) = \cos(\sqrt{k}\alpha)\)$.
-- $\(k = 0\)$ (Plane): $\(\sin_k(\alpha) = \alpha, \quad \cos_k(\alpha) = 1\)$.
-- $\(k < 0\)$ (Saddle): $\(\sin_k(\alpha) = \frac{\sinh(\sqrt{-k}\alpha)}{\sqrt{-k}}, \quad \cos_k(\alpha) = \cosh(\sqrt{-k}\alpha)\)$.
-
-The generalized double-angle formula is:
+The generalized Pythagorean identity is
 
 $$
-\cos_k(2\alpha) = \cos_k^2(\alpha) - k \sin_k^2(\alpha).
+\cos_k^2(\alpha) + k\sin_k^2(\alpha) = 1,
 $$
 
-Using the Pythagorean identity, the deformed unit can be written in two algebraically identical forms:
+where the generalized sine and cosine functions depend on the curvature parameter $k \in \mathbb{R}$:
+
+- $k > 0$ (sphere): $\sin_k(\alpha) = \dfrac{\sin(\sqrt{k}\alpha)}{\sqrt{k}}$, $\cos_k(\alpha) = \cos(\sqrt{k}\alpha)$.
+- $k = 0$ (plane): $\sin_k(\alpha) = \alpha$, $\cos_k(\alpha) = 1$.
+- $k < 0$ (saddle): $\sin_k(\alpha) = \dfrac{\sinh(\sqrt{-k}\alpha)}{\sqrt{-k}}$, $\cos_k(\alpha) = \cosh(\sqrt{-k}\alpha)$.
+
+The generalized double-angle formula is
 
 $$
-1 - \cos_k(2\alpha) = 2k \sin_k^2(\alpha).
+\cos_k(2\alpha) = \cos_k^2(\alpha) - k\sin_k^2(\alpha).
 $$
 
-The left-hand side is the canonical form used in the atom, as it preserves the unit.
+The deformed unity is
+
+$$
+U_k(\alpha) = 1 - \cos_k(2\alpha) = 2k\sin_k^2(\alpha).
+$$
+
+The left-hand side is the canonical form used in the atom because it preserves unity. Ranges:
+
+- $k > 0$: $U_k = 1 - \cos(2\sqrt{k}\alpha) \in [0,2]$.
+- $k = 0$: $U_0 = 0$ for all $\alpha$.
+- $k < 0$: $U_k = 1 - \cosh(2\sqrt{-k}\alpha) \le 0$.
+
+Zeros of $U_k$:
+
+- $k > 0$: $\alpha = \pi n/\sqrt{k}$, $n \in \mathbb{Z}$.
+- $k = 0$: all $\alpha$.
+- $k < 0$: only $\alpha = 0$.
 
 ## 24.4. The Curvature Atom
 
-Substituting the deformed unit into the phase atom, we obtain the **curvature atom**:
+$$
+F_k(A,B,E,\alpha) = \frac{A/E}{(1 - \cos_k(2\alpha)) + (A/E)B} = \frac{A}{E(1 - \cos_k(2\alpha)) + AB}.
+$$
 
-$$
-F_k(A, B, D, \alpha) = \frac{A \cdot D}{\bigl(1 - \cos_k(2\alpha)\bigr) + A \cdot \left(\frac{B}{D}\right)}.
-$$
+Domain: $E \neq 0$, $E \cdot U_k(\alpha) + AB \neq 0$. At $U_k = 0$ the atom reduces to $1/B$ for $A \neq 0$, $B \neq 0$; at $A = 0$ we have $0/0$, and the expression is undefined. At $E = 0$ the form containing $A/E$ is not admissible.
 
 The denominator consists of two terms:
-- **The deformed unit** $\(1 - \cos_k(2\alpha)\)$, which encodes the geometry of the computational space.
-- **The interaction term** $\(A(B/D)\)$, which encodes the modulation.
+
+- **Deformed unity** $1 - \cos_k(2\alpha)$, which encodes the geometry of the computational space.
+- **Interaction term** $(A/E)B = AB/E$, which encodes the modulation.
+
+The adjustable unit $E$ belongs to the atom instance $A$, not to the chain depth $B$.
 
 ## 24.5. Classification by Curvature
 
-The curvature parameter $\(k\)$ determines the Möbius class of the modulation step:
+For
 
-| Curvature $\(k\)$ | Geometry | $\(\cos_k(2\alpha)\)$ | Möbius Class | Behavior |
+$$
+F_k(A,B,E,\alpha) = \frac{A/E}{U_k(\alpha) + (A/E)B},
+\qquad
+U_k(\alpha) = 1 - \cos_k(2\alpha),
+$$
+
+consider the Möbius matrices for $E \neq 0$ and $E \cdot U_k + AB \neq 0$.
+
+When varying $B$ ($A$, $E$, $U_k$ fixed):
+
+$$
+F_k(B) = \frac{A/E}{U_k + (A/E)B}.
+$$
+
+$$
+M_B = \begin{pmatrix}
+0 & A/E \\
+A/E & U_k
+\end{pmatrix},
+\qquad
+\tau_B = U_k,
+\qquad
+\Delta_B = -(A/E)^2.
+$$
+
+For $A \neq 0$, $E \neq 0$, we have $\Delta_B < 0$, so the transformation is orientation-reversing. The discriminant is $\tau_B^2 - 4\Delta_B = U_k^2 + 4(A/E)^2 > 0$, so there are two real fixed points. The trace $U_k$ determines the position of the fixed points but not the class. At $A = 0$ the matrix $M_B$ is degenerate.
+
+When varying $A$ ($B$, $E$, $U_k$ fixed):
+
+$$
+F_k(A) = \frac{A/E}{U_k + (A/E)B} = \frac{A}{E U_k + AB}.
+$$
+
+$$
+M_A = \begin{pmatrix}
+1 & 0 \\
+B & E \cdot U_k
+\end{pmatrix},
+\qquad
+\tau_A = 1 + E \cdot U_k,
+\qquad
+\Delta_A = E \cdot U_k.
+$$
+
+The discriminant is
+
+$$
+\tau_A^2 - 4\Delta_A = (1 - E \cdot U_k)^2.
+$$
+
+Classification for real parameters ($E \neq 0$, $E \cdot U_k + AB \neq 0$):
+
+- $U_k = 0$: degenerate case ($\Delta_A = 0$).
+- $U_k \neq 0$, $E \cdot U_k = 1$: parabolic class; at $B = 0$ the matrix $M_A$ is the identity, so it is the identity transformation, not a nontrivial parabolic translation.
+- $U_k \neq 0$, $E \cdot U_k > 0$, $E \cdot U_k \neq 1$: hyperbolic class.
+- $U_k \neq 0$, $E \cdot U_k < 0$: orientation-reversing transformation with two real fixed points.
+- $E = 0$: not admissible in the form containing $A/E$.
+
+Role of curvature $k$:
+
+- **$k > 0$ (sphere):** $U_k(\alpha) = 1 - \cos(2\sqrt{k}\alpha) \in [0,2]$. Zeros of $U_k$: $\alpha = \pi n/\sqrt{k}$, $n \in \mathbb{Z}$ — degenerate case. For $U_k > 0$ and $E > 0$: $E \cdot U_k > 0$; parabolic class at $E \cdot U_k = 1$, hyperbolic at $E \cdot U_k \neq 1$. For $U_k > 0$ and $E < 0$: $E \cdot U_k < 0$, orientation-reversing transformation; the parabolic class $E \cdot U_k = 1$ is impossible because $E \cdot U_k < 0$.
+- **$k = 0$ (plane):** $U_0(\alpha) = 0$ for all $\alpha$. The atom is degenerate: $F_k = 1/B$ for $A \neq 0$, $B \neq 0$; at $A = 0$ the expression is undefined. The matrix $M_B = \begin{pmatrix} 0 & A/E \\ A/E & 0 \end{pmatrix}$ at $A \neq 0$, $E \neq 0$ is non-degenerate: $\Delta_B = -(A/E)^2 < 0$, two real fixed points $B = \pm 1$. The matrix $M_A = \begin{pmatrix} 1 & 0 \\ B & 0 \end{pmatrix}$ is degenerate: $\Delta_A = 0$.
+- **$k < 0$ (saddle):** $U_k(\alpha) = 1 - \cosh(2\sqrt{-k}\alpha) \le 0$; $U_k = 0$ only at $\alpha = 0$ — degenerate case. At $\alpha \neq 0$ and $E > 0$: $E \cdot U_k < 0$, orientation-reversing transformation with two real fixed points. At $\alpha \neq 0$ and $E < 0$: $E \cdot U_k > 0$; parabolic class at $E \cdot U_k = 1$ and hyperbolic at $E \cdot U_k \neq 1$ are possible.
+
+The elliptic class does not arise for real $\alpha$, $k$, $E \neq 0$: for $M_A$ the discriminant is $(1 - E \cdot U_k)^2 \ge 0$, and for $M_B$ it is positive. For a real Möbius matrix, ellipticity requires simultaneously $\Delta > 0$ and $\tau^2 - 4\Delta < 0$; here the second condition fails. The elliptic class is reached by complex continuation (S_00022).
+
+| Curvature $k$ | Geometry | $U_k(\alpha)$ | $M_B$ ($A,E \neq 0$) | $M_A$ ($E \neq 0$) |
 | :--- | :--- | :--- | :--- | :--- |
-| $\(k = 1\)$ | Sphere | $\(\cos(2\alpha)\)$ | Elliptic | Oscillations, return trajectories |
-| $\(k = 0\)$ | Plane | $\(1\)$ | Parabolic | Monotonic, Abel flow |
-| $\(k < 0\)$ | Saddle | $\(\cosh(\sqrt{-k} \cdot 2\alpha)\)$ | Hyperbolic | Exponential growth or decay |
-
-For $\(k < 0\)$, the deformed unit $\(1 - \cos_k(2\alpha) = 1 - \cosh(\sqrt{-k} \cdot 2\alpha)\)$ becomes strictly negative and grows without bound, driving the trace to values less than $\(-2\)$. This is the natural geometric origin of the hyperbolic class.
+| $k > 0$ | Sphere | $1 - \cos(2\sqrt{k}\alpha) \in [0,2]$; zeros $\alpha = \pi n/\sqrt{k}$ | $\Delta_B < 0$, two real fixed points | at $U_k = 0$ degenerate; at $U_k > 0$, $E \cdot U_k = 1$ parabolic (at $B = 0$ identity transformation); at $U_k > 0$, $E \cdot U_k > 0$, $E \cdot U_k \neq 1$ hyperbolic; at $U_k > 0$, $E \cdot U_k < 0$ orientation-reversing |
+| $k = 0$ | Plane | $0$ | $\Delta_B = -(A/E)^2 < 0$, two real fixed points $B = \pm 1$ | degenerate ($\Delta_A = 0$); $F_k = 1/B$ for $A \neq 0$, $B \neq 0$ |
+| $k < 0$ | Saddle | $1 - \cosh(2\sqrt{-k}\alpha) \le 0$; zero only at $\alpha = 0$ | $\Delta_B < 0$, two real fixed points | at $\alpha = 0$ degenerate; at $\alpha \neq 0$, $E > 0$: $E \cdot U_k < 0$, orientation-reversing; at $\alpha \neq 0$, $E < 0$: $E \cdot U_k > 0$, parabolic at $E \cdot U_k = 1$, hyperbolic at $E \cdot U_k \neq 1$ |
 
 ## 24.6. The Classical Atom as a Topological Waypoint
 
-In the elliptic regime $(\(k > 0\))$, as $\(\alpha\)$ varies monotonically, the deformed unit $\(1 - \cos_k(2\alpha)\)$ must pass through the value $\(1\)$. This occurs when $\(\cos_k(2\alpha) = 0\)$, which happens at $\(\alpha = \frac{\pi}{4\sqrt{k}}\)$. At this phase, the atom reduces to:
+In the regime $k > 0$, the deformed unity $U_k = 1 - \cos_k(2\alpha)$ passes through the value $1$. This occurs when $\cos(2\sqrt{k}\alpha) = 0$, that is, at
 
 $$
-F_k\left(A, B, D, \frac{\pi}{4\sqrt{k}}\right) = \frac{A \cdot D}{1 + A \cdot \left(\frac{B}{D}\right)},
+\alpha = \frac{\pi}{4\sqrt{k}} + \frac{\pi n}{2\sqrt{k}}, \qquad n \in \mathbb{Z}.
 $$
 
-which is the classical KMR atom with gauge $\(D\)$. The classical atom is therefore a **forced waypoint** in any continuous transition within the elliptic regime. 
-For $\(k \le 0\)$, the classical atom arises as a limiting boundary case as the geometry degenerates.
-
-## 24.7. Recursive Unfolding and Fractal Curvatures
-
-Because the unit $\(1\)$ is preserved, the curvature deformation can be applied **recursively**. 
-The atom can be unfolded into a hierarchy of curvatures:
+At this phase,
 
 $$
-1 \to 1 - \cos_{k_1}(2\alpha_1) \to 1 - \cos_{k_2}(2\alpha_2) - \cos_{k_1}(2\alpha_1) \to \cdots
+F_k\left(A,B,E,\alpha\right)=
+\frac{A/E}{1 + (A/E)B}=
+\frac{A}{E + AB}.
 $$
 
-Each step adds a new curvature layer, generating a fractal hierarchy of interacting geometries. 
-The unit is never eliminated; it is the base of the next unfolding. 
-This provides a natural mechanism for modeling systems with multiple curvature scales or hierarchical phase transitions.
+This is the atom with adjustable unit $E$. At $E = 1$ the canonical atom $A/(1 + AB)$ is obtained. If a continuous transition from $U_k < 1$ to $U_k > 1$ crosses the level $U_k = 1$, then by the intermediate value theorem it necessarily passes through this point. For $k \le 0$ there is no such point: at $k = 0$ we have $U_0 = 0$, and at $k < 0$ we have $U_k \le 0$.
+
+## 24.7. Recursive Unfolding (Heuristic Scheme)
+
+Since unity $1$ is preserved, the curvature deformation can be applied recursively. At each level, unity is replaced by $U_k = 1 - \cos_k(2\alpha)$. Schematically,
+
+$$
+1 \to U_{k_1}(\alpha_1) \to U_{k_2}(\alpha_2; U_{k_1}) \to \cdots
+$$
+
+where $U_{k_2}(\alpha_2; U_{k_1})$ denotes the deformation with curvature $k_2$ applied to the unity $U_{k_1}$. A strict recursive definition requires verification that at each level the generalized Pythagorean identity is preserved when $1$ is replaced by the previous deformed unity; in its current form this is a heuristic scheme for a future generalization, not a verified formula. Each step adds a new curvature layer; unity is not eliminated but serves as the base of the next unfolding. This gives a heuristic mechanism for modeling systems with multiple curvature scales.
 
 ## 24.8. Conclusion
 
-The rigid unit is not a constant to be eliminated, but a structural anchor to be deformed. The curvature atom 
+Rigid unity is not a constant to be eliminated but a structural anchor to be deformed. The curvature atom
 
 $$
-F_k(A, B, D, \alpha) = \frac{A \cdot D}{\bigl(1 - \cos_k(2\alpha)\bigr) + A \cdot (B/D)}
+F_k(A,B,E,\alpha)=
+\frac{A/E}{(1 - \cos_k(2\alpha)) + (A/E)B}=
+\frac{A}{E(1 - \cos_k(2\alpha)) + AB}
 $$
 
-preserves the unit explicitly, naturally produces all three Möbius classes, and admits recursive unfolding into a fractal hierarchy of curvatures. 
-The phase $\(\alpha\)$ controls the geometry within a given $\(k\)$, the gauge $\(D\)$ balances the computational scale, and the curvature $\(k\)$ determines the fundamental conjugacy class of the space.
+is defined for $E \neq 0$, $E \cdot U_k + AB \neq 0$. The parameter $k$ controls the geometry via $U_k = 1 - \cos_k(2\alpha)$; the adjustable unit $E$ belongs to the atom instance $A$; the phase $\alpha$ sets the position within a given curvature. For real parameters, the matrix in $B$ at $A \neq 0$, $E \neq 0$ has $\Delta_B < 0$ and gives two real fixed points. The matrix in $A$ gives the parabolic class at $E \cdot U_k = 1$, the hyperbolic class at $E \cdot U_k \neq 1$, $E \cdot U_k > 0$, and an orientation-reversing transformation at $E \cdot U_k < 0$. At $U_k = 0$ — the degenerate case. At $k = 0$, $U_0 = 0$, $F_k = 1/B$ for $A \neq 0$, $B \neq 0$; $M_A$ is degenerate ($\Delta_A = 0$), while $M_B$ at $A \neq 0$, $E \neq 0$ is non-degenerate ($\Delta_B < 0$) and has two real fixed points $B = \pm 1$. At $k < 0$, $\alpha \neq 0$, $E > 0$, we have $\Delta_A = E \cdot U_k < 0$; at $k < 0$, $\alpha \neq 0$, $E < 0$, we have $\Delta_A > 0$. The elliptic class is reached by complex continuation.
 
 ---
 
@@ -157,11 +232,18 @@ The phase $\(\alpha\)$ controls the geometry within a given $\(k\)$, the gauge $
 
 | Object | Formula |
 | :--- | :--- |
-| Generalized Pythagorean identity | $\(\cos_k^2(\alpha) + k\sin_k^2(\alpha) = 1\)$ |
-| Generalized double angle | $\(\cos_k(2\alpha) = \cos_k^2(\alpha) - k\sin_k^2(\alpha)\)$ |
-| Deformed unit | $\(1 - \cos_k(2\alpha) = 2k\sin_k^2(\alpha)\)$ |
-| Curvature atom | $\(F_k(A, B, D, \alpha) = \dfrac{A \cdot D}{\bigl(1 - \cos_k(2\alpha)\bigr) + A(B/D)}\)$ |
-| Elliptic regime | $\(k = 1\)$, $\(\tau_B = 1 - \cos(2\alpha) \in [0, 2]\)$ |
-| Parabolic regime | $\(k = 0\)$, deformed unit $\(\to 0\)$ |
-| Hyperbolic regime | $\(k < 0\)$, deformed unit $\(\to -\infty\)$ |
-| Classical waypoint | $\(\alpha = \frac{\pi}{4\sqrt{k}}\)$, atom reduces to $\(A/(1 + A(B/D))\)$ |
+| Generalized Pythagorean identity | $\cos_k^2(\alpha) + k\sin_k^2(\alpha) = 1$ |
+| Generalized double angle | $\cos_k(2\alpha) = \cos_k^2(\alpha) - k\sin_k^2(\alpha)$ |
+| Deformed unity | $U_k(\alpha) = 1 - \cos_k(2\alpha) = 2k\sin_k^2(\alpha)$ |
+| Ranges of $U_k$ | $k > 0$: $[0,2]$, zeros $\alpha = \pi n/\sqrt{k}$; $k = 0$: $0$; $k < 0$: $(-\infty, 0]$, zero only at $\alpha = 0$ |
+| Curvature atom | $F_k(A,B,E,\alpha) = \dfrac{A/E}{U_k(\alpha) + (A/E)B} = \dfrac{A}{E U_k(\alpha) + AB}$, $E \neq 0$, $E U_k + AB \neq 0$ |
+| Degenerate case $U_k = 0$ | $F_k = 1/B$ for $A \neq 0$, $B \neq 0$; at $A = 0$ undefined |
+| Matrix in $B$ | $M_B = \begin{pmatrix} 0 & A/E \\ A/E & U_k \end{pmatrix}$, $\tau_B = U_k$, $\Delta_B = -(A/E)^2$; at $A,E \neq 0$: $\Delta_B < 0$, two real fixed points |
+| Matrix in $A$ | $M_A = \begin{pmatrix} 1 & 0 \\ B & E \cdot U_k \end{pmatrix}$, $\tau_A = 1 + E \cdot U_k$, $\Delta_A = E \cdot U_k$ |
+| Discriminant of $M_A$ | $(1 - E \cdot U_k)^2$ |
+| Classification of $M_A$ (real parameters) | $U_k = 0$: degenerate; $U_k \neq 0$, $E \cdot U_k = 1$: parabolic (at $B = 0$ identity transformation); $U_k \neq 0$, $E \cdot U_k > 0$, $\neq 1$: hyperbolic; $U_k \neq 0$, $E \cdot U_k < 0$: orientation-reversing; $E = 0$: not admissible |
+| Ellipticity condition | For a real Möbius matrix, $\Delta > 0$ and $\tau^2 - 4\Delta < 0$ are required; here for $M_A$ the discriminant is $(1 - E U_k)^2 \ge 0$, and for $M_B$ it is positive, so the elliptic class does not arise for real parameters |
+| Classical waypoint | $k > 0$, $\alpha = \dfrac{\pi}{4\sqrt{k}} + \dfrac{\pi n}{2\sqrt{k}}$: $U_k = 1$, $F_k = \dfrac{A}{E + AB}$; at $E = 1$: $\dfrac{A}{1 + AB}$ |
+| $k = 0$ | $U_0 = 0$, $F_k = 1/B$ (for $A \neq 0$, $B \neq 0$); $M_A$ degenerate ($\Delta_A = 0$); $M_B$ at $A, E \neq 0$ non-degenerate ($\Delta_B < 0$), fixed points $B = \pm 1$ |
+| $k < 0$ | $U_k \le 0$; at $\alpha \neq 0$, $E > 0$: $\Delta_A < 0$, orientation-reversing; at $\alpha \neq 0$, $E < 0$: $\Delta_A > 0$, parabolic at $E U_k = 1$, hyperbolic at $E U_k \neq 1$; at $\alpha = 0$: degenerate |
+| Recursive unfolding | $1 \to U_{k_1}(\alpha_1) \to U_{k_2}(\alpha_2; U_{k_1}) \to \cdots$ — heuristic scheme; strict verification of identity preservation has not been carried out |
