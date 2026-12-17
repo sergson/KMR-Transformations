@@ -174,6 +174,58 @@ on the domain where the intermediate denominators are nonzero.
 
 Important: simply replacing $\odot$ by $\oslash$ without changing the parameter signs gives the reflection $1-x$, not the decrement. The decrement requires the consistent replacement $1\mapsto -1$ in both slots.
 
+## 29.6a. Reflection as a By-Product of Naive Operator Swap
+
+A naive swap of the two operations with unit base does **not** produce the decrement. Instead,
+
+$$1\odot(x\oslash1)=1\odot\frac{x}{1-x}=\frac{1}{1+\frac{x}{1-x}}=1-x.$$
+
+Thus
+
+$$\boxed{1\odot(x\oslash1)=1-x\neq x-1.}$$
+
+This is an **involution** (reflection about $1/2$), not a translation by $-1$:
+
+$$R(x)=1-x,\qquad R(R(x))=x.$$
+
+The reflection changes the sign of the increment and reverses orientation, whereas the decrement $x-1$ preserves orientation. Therefore, swapping $\odot$ and $\oslash$ at unit base is insufficient for the decrement; it produces a different element of the Möbius group.
+
+The correct decrement requires a consistent replacement $1\mapsto -1$ in both slots:
+
+$$(-1)\oslash\bigl(x\odot(-1)\bigr)=x-1,$$
+
+or, equivalently via duality $A\oslash K=A\odot(-K)$,
+
+$$(-1)\odot\bigl((-x)\odot1\bigr)=x-1.$$
+
+Without a literal negative unit, the decrement is written through the KMR representation of the negative unit
+
+$$M=1\oslash\bigl(1\oslash(1\odot1)\bigr),$$
+
+as
+
+$$\boxed{M\oslash\bigl(x\odot M\bigr)=x-1.}$$
+
+### 29.6a.1. Summary of the Three Distinct Operations
+
+| Expression | Result | Nature |
+| :--- | :--- | :--- |
+| $1\oslash(x\odot1)$ | $x+1$ | Increment (translation by $+1$) |
+| $1\odot(x\oslash1)$ | $1-x$ | Reflection about $1/2$ (involution) |
+| $(-1)\oslash\bigl(x\odot(-1)\bigr)$ | $x-1$ | Decrement (translation by $-1$) |
+
+The three operations are algebraically distinct elements of the Möbius group. The reflection is not a translation: it has a fixed point $x=1/2$, whereas the increment and decrement have no fixed points in $\mathbb{R}$.
+
+### 29.6a.2. KMR-Only Form Without Literal Negative Unit
+
+Using $M=1\oslash\bigl(1\oslash(1\odot1)\bigr)$,
+
+$$\boxed{T_-(x)=M\oslash\bigl(x\odot M\bigr)=x-1,}$$
+
+with the reflection expressed in KMR-only form as
+
+$$\boxed{R(x)=1\odot(x\oslash1)=1-x.}$$
+
 ---
 
 ## 29.7. Conclusion
