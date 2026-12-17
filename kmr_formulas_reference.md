@@ -154,6 +154,16 @@ This document provides a comprehensive reference of all properties and formulas 
 | $f^t(x) = x \odot t = \frac{x}{1 + tx}$ | Continuous 1D KMR flow (homogeneous chain) | 20.3 |
 | $x_{n+1} = x \odot x_n = \frac{x}{1 + x x_n}$ | Self-referential iteration (fixed parameter) | 20.6 |
 | $x_\infty = \frac{\sqrt{1 + 4x^2} - 1}{2x}$ | Attractor of self-referential chain | 20.6 |
+| $T(x)=1\oslash(x\odot1)=x+1$ | Two-tick slot-alternating increment cycle; domain $x\neq -1$; no external inversion | 29.3.2 |
+| $T^{\circ n}(x)=x+n$ | $n$-fold full-cycle increment; domain excludes $x\in\{-1,-2,\dots,-n\}$ | 29.4.1 |
+| $T^{\circ n}(x)=\underbrace{1\oslash\bigl(\cdots(1\oslash(x\odot1))\odot1\cdots\bigr)}_{n\ \text{cycles}}=x+n$ | Expanded notation of the $n$-fold increment cycle | 29.4.1 |
+| $a_{2m}=x+m,\quad a_{2m+1}=\dfrac{x+m}{x+m+1}$ | Atomic sawtooth chain of the increment cycle; even nodes are integers, odd nodes are compressed fractions | 29.4.2 |
+| $T_-(x)=(-1)\oslash\bigl(x\odot(-1)\bigr)=x-1$ | Two-tick slot-alternating decrement cycle; consistent sign change $1\mapsto -1$ in both slots | 29.6 |
+| $T_-^{\circ n}(x)=x-n$ | $n$-fold full-cycle decrement | 29.6 |
+| $T_-^{\circ n}(x)=\underbrace{(-1)\oslash\bigl(\cdots((-1)\oslash(x\odot(-1)))\odot(-1)\cdots\bigr)}_{n\ \text{cycles}}=x-n$ | Expanded notation of the $n$-fold decrement cycle | 29.6 |
+| $1\oslash(x\odot1)=x+1$ | Canonical increment identity; internal resonance between $\odot$ and $\oslash$ under slot alternation | 29.3.2 |
+| $M=1\oslash\bigl(1\oslash(1\odot1)\bigr)$ | KMR representation of the negative unit; no literal negative unit in the expression | 29.6 |
+| $T_-(x)=M\oslash\bigl(x\odot M\bigr)=x+M$ | Decrement cycle in KMR-only notation without literal negative unit; $M$ is the KMR negative unit | 29.6 |
 
 ### 9b. Continuous Phase Atom (S_00023)
 
