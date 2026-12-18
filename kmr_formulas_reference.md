@@ -31,10 +31,18 @@ This document provides a comprehensive reference of all properties and formulas 
 | $A ⊘ K ≔ \frac{A}{1 - K \cdot A}$ | Inverse KMR operator definition | 3.2 |
 | $A ⊙ 1 = \frac{A}{1 + A}$ | Single application of direct operator | 2.1 |
 | $A ⊘ 1 = \frac{A}{1 - A}$ | Single application of inverse operator | 2.2 |
+
+### 2. Сonvert equivalent algebraic expressions
+| Formula | Property Description | Section Reference |
+|---------|---------------------|-------------------|
 | $A ⊙ K = A ⊘ (-K)$ | Duality between operators | 9.2 |
 | $A ⊘ K = A ⊙ (-K)$ | Duality (symmetric form) | 9.2 |
+| $-(A\odot K)=(-A)\oslash K$ | Sign-pull identity for the direct atom | 29.6a.5 |
+| $-(A\oslash K)=(-A)\odot K$ | Sign-pull identity for the inverse atom | 29.6a.5 |
+| $-(A\odot K)=(-A)\odot(-K)$ | Scaling form of the sign-pull identity for the direct atom | 29.6a.5 |
+| $-(A\oslash K)=(-A)\oslash(-K)$ | Scaling form of the sign-pull identity for the inverse atom | 29.6a.5 |
 
-### 2. Fundamental Algebraic Properties
+### 3. Fundamental Algebraic Properties
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $A ⊙ 0 = A$ | Identity element for direct operator | 5.1 |
@@ -48,7 +56,7 @@ This document provides a comprehensive reference of all properties and formulas 
 | $A ⊙ K \neq K ⊙ A$ | Non-commutativity | 5.1 |
 | $A ⊙ X = X \implies X = 0$ | Fixed point property | 5.3 |
 
-### 3. Composition Laws and Iterations
+### 4. Composition Laws and Iterations
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $(A ⊙ K) ⊙ C = A ⊙ (K + C)$ | Group property for direct operator | 9.2, 20.3 |
@@ -64,7 +72,7 @@ This document provides a comprehensive reference of all properties and formulas 
 | $\left( \left( (A ⊙ K) ⊘ (A ⊙ C) \right) ⊘ A^{-1} \right)^{-1} = K - (A ⊙ C)$ | Composition identity for mixed operators | 14.8.4.2 |
 | $\left( \left( (A ⊘ K) ⊙ (A ⊘ C) \right) ⊘ A^{-1} \right)^{-1} = (A ⊘ C) - K$ | Composition identity for inverse operators | 14.8.4.3 |
 
-### 4. Differential and Integral Properties
+### 5. Differential and Integral Properties
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $\frac{\partial}{\partial K}(A ⊙ K) = -(A ⊙ K)^2$ | Flow equation for direct operator | 9.3, 13.2 |
@@ -73,7 +81,7 @@ This document provides a comprehensive reference of all properties and formulas 
 | $A ⊘ (A^{-1} + \varepsilon) = -\frac{1}{\varepsilon}$ | Laurent expansion at inverse singularity | 9.4 |
 | $y'' = 2y^3$ | Differential equation solved by $y = A ⊘ K$ | 13.6.2 |
 
-### 5. Parameter Extraction (Tunneling)
+### 6. Parameter Extraction (Tunneling)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $K = \frac{1}{X} - \frac{1}{A}$ from $A ⊙ K = X$ | Parameter extraction for direct operator | 10.2.2 |
@@ -89,7 +97,7 @@ This document provides a comprehensive reference of all properties and formulas 
 | $A_k = \frac{1}{X ⊘ A_n ⊘ \dots ⊘ A_{k+1}} - \frac{1}{A_1 ⊙ \dots ⊙ A_{k-1}}$ | Extract intermediate element ($1 < k < n$) | 11.3.4 |
 | $A_n = X^{-1} - Z^{-1}, Z = A_1 ⊙ ... ⊙ A_{n-1}$ | Extracting the Last Element | 11.3.1 |
 
-### 5b. Extraction via Imaginary Atom (S_00028)
+### 7. Extraction via Imaginary Atom (S_00028)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $z\in\{j,-j\},\quad z^2=-1,\quad 1/z=-z$ | Imaginary atom (unit-modulus tunneling probe) | 28.1 |
@@ -111,7 +119,7 @@ This document provides a comprehensive reference of all properties and formulas 
 | $C=0\Leftrightarrow E=1$ | Canonical limit: zero defect at $E=1$ | 28.7 |
 | Domains: $E\neq0$, $E\pm Ab\neq0$; $F\neq0$; $C\pm z\neq0$; $E-1\mp zA\neq0$ | Admissibility conditions | 28.1, 28.4, 28.7 |
 
-### 6. Arithmetic via KMR
+### 8. Arithmetic via KMR
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $K + C = \left(((A ⊙ K) ⊙ C) ⊘ A^{-1}\right)^{-1}$ | Addition through KMR operators | 10.3.1 |
@@ -129,7 +137,7 @@ This document provides a comprehensive reference of all properties and formulas 
 | $\frac{K}{C} = \left( \left( A ⊙ \underbrace{\frac{1}{C} ⊙ \cdots ⊙ \frac{1}{C}}_{K \text{ times}} \right) ⊘ A^{-1} \right)^{-1}$ | Division (iterative form for integer K) | 14.4 |
 | $\frac{K}{C} = \left( \left( (A ⊘ K) ⊙ C^{-1} \right) ⊘ A^{-1} \right)^{-1}$ | Division (alternative direct form) | 14.4 |
 
-### 7. Power Functions and Exponential Chains
+### 9. Power Functions and Exponential Chains
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $K^2 = \Bigl( \bigl( A \odot \underbrace{K \odot \cdots \odot K}_{K \text{ times}} \bigr) \oslash A^{-1} \Bigr)^{-1}$ | Integer square chain | 17.2, 18.1 |
@@ -139,14 +147,14 @@ This document provides a comprehensive reference of all properties and formulas 
 | $A \odot K^{r} = \bigl( A \odot K^{n} \bigr) \odot \Delta_{\text{flow}}$ | Spectral isomorphic relation ($\Delta_{\text{flow}} = K^{r} - K^{n}$) | 17.4 |
 | $K^2 = \Bigl( \bigl( (A \odot \underbrace{K \odot \cdots \odot K}_{D \text{ times}}) \odot (K \cdot F) \bigr) \oslash A^{-1} \Bigr)^{-1}$ | Real square decomposition ($K = D + F$) | 14.8.5.1 |
 
-### 8. Decomposition and Iteration Properties
+### 10. Decomposition and Iteration Properties
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $A ⊙ (K \cdot (D + F)) = \left( A ⊙ (K \cdot D) \right) ⊙ (K \cdot F)$ | Decomposition theorem | 14.3 |
 | $A ⊙ (K \cdot C) = A ⊙ K ⊙ (K \cdot (C-1))$ | Recursive form | 14.3 |
 | $A ⊙ (K \cdot C) = \underbrace{((A ⊙ K) ⊙ K) \dots ⊙ K}_{C \text{ times}}$ | Iteration decomposition | 14.5 |
 
-### 9a. Iterators and Flows (Chain Paradigm)
+### 11. Iterators and Flows (Chain Paradigm)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $\alpha(f(x)) = \alpha(x) + 1$ | Abel functional equation | 20.1 |
@@ -161,11 +169,18 @@ This document provides a comprehensive reference of all properties and formulas 
 | $T_-(x)=(-1)\oslash\bigl(x\odot(-1)\bigr)=x-1$ | Two-tick slot-alternating decrement cycle; consistent sign change $1\mapsto -1$ in both slots | 29.6 |
 | $T_-^{\circ n}(x)=x-n$ | $n$-fold full-cycle decrement | 29.6 |
 | $T_-^{\circ n}(x)=\underbrace{(-1)\oslash\bigl(\cdots((-1)\oslash(x\odot(-1)))\odot(-1)\cdots\bigr)}_{n\ \text{cycles}}=x-n$ | Expanded notation of the $n$-fold decrement cycle | 29.6 |
-| $M=1\oslash\bigl(1\oslash(1\odot1)\bigr)$ | KMR representation of the negative unit; avoids literal $-1$ | 29.6a |
+| $M=1\oslash\bigl(1\oslash(1\odot1)\bigr)=-1$ | KMR negative-unit atom; formula label **(29.NU)** | 29.6a.4 |
 | $T_-(x)=M\oslash\bigl(x\odot M\bigr)=x-1$ | Decrement in KMR-only notation without literal negative unit | 29.6a |
+| $T_-(x)=M\oslash(x\oslash1)=x-1$ | Decrement via the KMR negative-unit atom $M$ | 29.6a.4 |
+| $T_-(x)=-(1\odot(x\oslash1))=x-1$ | Negated direct outer atom gives the decrement | 29.6a.5 |
+| $T_-(x)=(-1)\oslash(x\oslash1)=x-1$ | Decrement via negative-unit outer inverse atom and inverse inner atom | 29.6a.3 |
 | $R(x)=1\odot(x\oslash1)=1-x$ | Reflection about $1/2$; involution $R(R(x))=x$; not a decrement; $1\odot(x\oslash1)\neq x-1$ | 29.6a |
+| $R_{-1/2}(x)=-(1\oslash(x\odot1))=-x-1$ | Reflection about $-1/2$ | 29.6a.5 |
+| $R_{-1/2}(x)=(-1)\odot(x\odot1)=-x-1$ | Negative increment; reflection about $-1/2$ | 29.6a.3 |
+| $R_{-1/2}(R_{-1/2}(x))=x$ | Involution  | 29.6a.5 |
+| $1\odot\bigl(-(x\oslash1)\bigr)=\dfrac{1-x}{1-2x}$ | Not a increment or decrement; Möbius transformation with pole at $x=1/2$ | 29.6a.3 |
 
-### 9b. Continuous Phase Atom (S_00023)
+### 12. Continuous Phase Atom (S_00023)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $F(A,B,E)=\dfrac{A}{E\pm AB}=\dfrac{A/E}{1\pm (A/E)B}$ | Atom with adjustable unit $E$; $E$ occupies the unity position in the denominator | 23.1 |
@@ -197,7 +212,7 @@ $$
 $\tau_A=1+E U(\alpha)$, $\Delta_A=E U(\alpha)$
 Möbius matrix in $A$; discriminant $(1-EU(\alpha))^2$, section 23.4
 
-### 9c. Curvature Atom (S_00024)
+### 13. Curvature Atom (S_00024)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $\cos_k^2(\alpha)+k\sin_k^2(\alpha)=1$ | Generalized Pythagorean identity | 24.3 |
@@ -227,7 +242,7 @@ $$
 
 $\tau_A=1+E U_k(\alpha)$, $\Delta_A=E U_k(\alpha)$ Matrix in $A$; discriminant $(1-EU_k(\alpha))^2$, section 24.5
 
-### 10. Dimensional Modulations (2D and 3D Cross-Chains)
+### 14. Dimensional Modulations (2D and 3D Cross-Chains)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $u_1(t)\, u_2(t) = C$ | True invariant of real 2D cross-chain (hyperbolic) | 21.2.3 |
@@ -236,7 +251,7 @@ $\tau_A=1+E U_k(\alpha)$, $\Delta_A=E U_k(\alpha)$ Matrix in $A$; discriminant $
 | $u_1 + u_3 = C$ | True invariant of real 3D mediated cascade (linear) | 21.3.4 |
 | $u_1^2 + u_2^2 + u_3^2 \neq \text{const}$ | Failed spherical invariant in 3D | 21.3.3 |
 
-### 11а. Complex Continuation and Trigonometry (S_00022)
+### 15. Complex Continuation and Trigonometry (S_00022)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $z(t) = \frac{1}{u + jt} = \frac{u - jt}{u^2 + t^2}$ | Complex KMR flow (imaginary parameter $K=jt$) | 22.1 |
@@ -245,7 +260,7 @@ $\tau_A=1+E U_k(\alpha)$, $\Delta_A=E U_k(\alpha)$ Matrix in $A$; discriminant $
 | $\cos\theta = \frac{u}{\sqrt{u^2 + t^2}}, \quad \sin\theta = \frac{t}{\sqrt{u^2 + t^2}}$, где $\theta = \mathrm{atan2}(t,u)$ | Sine and cosine as rational projections of the flow | 22.3 |
 | $\frac{z(t)}{\lvert z(t) \rvert} = e^{-j\theta}$, где $\theta = \mathrm{atan2}(t,u)$ | Euler's formula as polar form of the chain | 22.4 |
 
-### 11b. Algebraic Origin of j and Inverse Multiplicity (S_00022)
+### 16. Algebraic Origin of j and Inverse Multiplicity (S_00022)
 | Formula | Property Description | Section Reference |
 |---------|---------------------|-------------------|
 | $X' = -X^2,\; X = A \odot K$ | Flow equation in target variable (see §4) | 22.0.1 |
