@@ -108,7 +108,12 @@ $$T^{\circ n}(x)=\underbrace{1\oslash\bigl((1\oslash(\cdots(1\oslash}_{n\text{ t
 
 If each atom is considered separately, the chain has the form
 
-$$a_0=x,\qquad a_{k+1}=\begin{cases}a_k\odot1, & k\ \text{even},\\1\oslash a_k, & k\ \text{odd}.\end{cases}$$
+$$
+a_0 = x, \qquad a_{k+1} = \begin{cases} 
+a_k \odot 1, & k \text{ even}, \\ 
+1 \oslash a_k, & k \text{ odd}. 
+\end{cases}
+$$
 
 Then for $m=0,1,2,\dots$
 
